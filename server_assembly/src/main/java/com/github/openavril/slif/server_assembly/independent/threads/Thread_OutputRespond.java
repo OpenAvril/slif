@@ -18,26 +18,20 @@ public class Thread_OutputRespond {
         stat_CLASS_boot1_DEFINE_Thread_OutputRespond(sysThreadId);
         stat_REG_boot0_DECLAIRE_Thread_OutputRespond(sysThreadId);
     }
-    public void dyn_Thread_OutputRespond(byte sysThreadId, Framework obj, byte threadId) {
+    public void dyn_Thread_OutputRespond(byte sysThreadId, Framework obj) {
         System.out.printf("thread " + sysThreadId + " :: entered : Thread_OutputRespond : dyn_Thread_OutputRespond(sysThreadId)" + ".%n");
         boolean checkPass = false;
         while (!checkPass) {
             MutexQue.startByLock(sysThreadId, obj.dyn_CLASS_get_App(sysThreadId).dyn_CLASS_get_Execute(sysThreadId).dyn_get_PgmHandle_MutexQue_For_Epicentre_ConditionCode(sysThreadId), stat_CONST_AccessId_MutexQueConditionCode_ThreadRespond);
             obj.dyn_CLASS_get_App(sysThreadId).dyn_CLASS_get_Execute(sysThreadId).dyn_CLASS_get_Execute_Control(sysThreadId).dyn_REG_set_Item_On_List_Of_Flag_ThreadInitialised(sysThreadId, sysThreadId, true);
+
             MutexQue.endByUnlock(sysThreadId, obj.dyn_CLASS_get_App(sysThreadId).dyn_CLASS_get_Execute(sysThreadId).dyn_get_PgmHandle_MutexQue_For_Epicentre_ConditionCode(sysThreadId), stat_CONST_AccessId_MutexQueConditionCode_ThreadRespond);
             checkPass = true;
         }
         checkPass = false;
         boolean temp = true;
         while (!checkPass) {
-            temp = true;
-            for (byte index = 0; index < 3; index++) {
-                if (!obj.dyn_CLASS_get_App(sysThreadId).dyn_CLASS_get_Execute(sysThreadId).dyn_CLASS_get_Execute_Control(sysThreadId).dyn_REG_get_Item_On_List_Of_Flag_ThreadInitialised(sysThreadId, index)) {
-                    temp = false;
-                }
-            }
             MutexQue.startByLock(sysThreadId, obj.dyn_CLASS_get_App(sysThreadId).dyn_CLASS_get_Execute(sysThreadId).dyn_get_PgmHandle_MutexQue_For_Epicentre_ConditionCode(sysThreadId), stat_CONST_AccessId_MutexQueConditionCode_ThreadRespond);
-            obj.dyn_CLASS_get_App(sysThreadId).dyn_CLASS_get_Execute(sysThreadId).dyn_CLASS_get_Execute_Control(sysThreadId).dyn_REG_set_Flag_is_SystemInitialised(sysThreadId, temp);
             if (obj.dyn_CLASS_get_App(sysThreadId).dyn_CLASS_get_Execute(sysThreadId).dyn_CLASS_get_Execute_Control(sysThreadId).dyn_REG_get_Flag_is_SystemInitialised(sysThreadId)) {
                 checkPass = true;
             }
@@ -48,7 +42,8 @@ public class Thread_OutputRespond {
             MutexQue.startByLock(sysThreadId, obj.dyn_CLASS_get_App(sysThreadId).dyn_CLASS_get_Execute(sysThreadId).dyn_get_PgmHandle_MutexQue_For_Epicentre_ConditionCode(sysThreadId), stat_CONST_AccessId_MutexQueConditionCode_ThreadRespond);
             if (obj.dyn_CLASS_get_App(sysThreadId).dyn_CLASS_get_Execute(sysThreadId).dyn_CLASS_get_Execute_Control(sysThreadId).dyn_REG_get_Flag_is_SystemInitialised(sysThreadId)) {
                 MutexQue.startByLock(sysThreadId, obj.dyn_CLASS_get_App(sysThreadId).dyn_CLASS_get_Execute(sysThreadId).dyn_get_PgmHandle_MutexQue_For_Epicentre_ConditionCode(sysThreadId), stat_CONST_AccessId_MutexQueConditionCode_ThreadRespond);
-                obj.dyn_STRUCT_get_Thread_OutputRespond(sysThreadId).stat_App_Thread_Respond(sysThreadId, obj, sysThreadId);
+
+                //obj.dyn_STRUCT_get_Thread_OutputRespond(sysThreadId).stat_App_Thread_Respond(sysThreadId, obj, sysThreadId);
             }
             MutexQue.startByLock(sysThreadId, obj.dyn_CLASS_get_App(sysThreadId).dyn_CLASS_get_Execute(sysThreadId).dyn_get_PgmHandle_MutexQue_For_Epicentre_ConditionCode(sysThreadId), stat_CONST_AccessId_MutexQueConditionCode_ThreadRespond);
             if (!obj.dyn_CLASS_get_App(sysThreadId).dyn_CLASS_get_Execute(sysThreadId).dyn_CLASS_get_Execute_Control(sysThreadId).dyn_REG_get_Flag_is_SystemInitialised(sysThreadId)) {
@@ -60,7 +55,6 @@ public class Thread_OutputRespond {
     }
     public void dyn_REG_boot1_DEFINE_Thread_OutputRespond(byte sysThreadId, Framework obj) {
         System.out.printf("thread " + sysThreadId + " :: entered : Thread_OutputRespond : dyn_REG_boot1_DEFINE_Thread_OutputRespond(sysThreadId)" + ".%n");
-        dyn_REG_boot1_DEFINE_Thread_OutputRespond(sysThreadId, obj);
         stat_REG_boot1_DEFINE_Buffer_Output(sysThreadId);
         System.out.printf("thread " + sysThreadId + " :: exiting : Thread_OutputRespond : dyn_REG_boot1_DEFINE_Thread_OutputRespond(sysThreadId)" + ".%n");
     }
@@ -75,7 +69,7 @@ public class Thread_OutputRespond {
         stat_REG_boot3_INITIALISE_Buffer_Output(sysThreadId, structDEFAULT_Output);
         stat_REG_boot3_INITIALISE_flag_isNewOutputReady(sysThreadId);
         System.out.printf("thread " + sysThreadId + " :: exiting : Thread_OutputRespond : dyn_REG_boot3_INITIALISE_Thread_OutputRespond(sysThreadId)" + ".%n");    }
-    public Object dyn_REG_get_Buffer_Output(byte sysThreadId) {
+    public Output dyn_REG_get_Buffer_Output(byte sysThreadId) {
         System.out.printf("thread " + sysThreadId + " :: <= Class Output : Thread_OutputRespond : dyn_REG_get_Buffer_Output(sysThreadId)" + ".%n");
         return stat_REG_get_Buffer_Output(sysThreadId);
     }
@@ -403,7 +397,7 @@ public class Thread_OutputRespond {
         stat_REG_flag_isNewOutputReady = false;
         System.out.printf("thread " + sysThreadId + " :: exiting : Thread_OutputRespond : stat_REG_boot3_INITIALISE_flag_isNewOutputReady(sysThreadId)" + ".%n");
     }
-    private static Object stat_REG_get_Buffer_Output(byte sysThreadId) {
+    private static Output stat_REG_get_Buffer_Output(byte sysThreadId) {
         System.out.printf("thread " + sysThreadId + " :: <= Class Output : Thread_OutputRespond : stat_REG_get_Buffer_Output(sysThreadId)" + ".%n");
         return stat_REG_Buffer_For_Output;
     }

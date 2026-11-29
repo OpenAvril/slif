@@ -7,10 +7,15 @@
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
         <module name="slif_epicentre" />
-        <module name="slif_server_sssembly" />
+        <module name="slif_server_assembly" />
         <module name="slif_launch_que" />
+        <module name="slif_stemisphore" />
         <module name="slif_mutex_que" />
+        <module name="slif_CBOC" />
       </profile>
     </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="slif_stemisphore" target="1.8" />
+    </bytecodeTargetLevel>
   </component>
 </project>

@@ -1,17 +1,30 @@
 # Silicon Life Open Source Package:
 
-## slif Sub-packages.
-- MutexQue : slif_mutex_que-1.3.0.jar
-
-## *UNDER DEVELOPMENT*
-
-- Stemisphore : slif_stemisphore, v-1.2.x.
-
-- LaunchQue : slif_launch_que, v-1.2.x.
-
-- LeftHemisphore : slif_epicentre. v-1.2.x. ***TEMPLATE for user Compilation***
+---
 
 ---
+## slif Sub-packages.
+
+--- 
+ - MutexQue : slif_mutex_que, v-1.5.1.
+
+---
+- Stemisphore : slif_stemisphore, v-1.5.1 **UNDER DEVELOPMENT**
+
+---
+ - LaunchQue : slif_launch_que, v-1.5.1.
+
+---
+ - LeftHemisphore : slif_epicentre-1.5.1-SNAPSHOT ***TEMPLATE for user Compilation*** **UNDER DEVELOPMENT**
+ 
+---
+ - Server Shell : slif_server_assembly-1.5.1-SNAPSHOT ***TEMPLATE for user Compilation*** **UNDER DEVELOPMENT**
+ 
+
+---
+
+---
+
 ---
 ## OpenAvril / slif:
 
@@ -19,7 +32,7 @@ Java .Jar 'slif' Raspberry Pi prototype board firmware update :: MIT package(s) 
 
 Is planned to become a part of as part of Grittith University - Nathan Open Source comtrubitation to MIT packages for my master thesis project, is an open-source development project hosted on GitHub under the Silicon Life ecosystem.
 
-Via concurrency, 'zinc' and 'slif' libraries double the combined input and output efficiency with three "Threads; Input, Output, Task." Expect a united trio, making developer / editors protytype board(s). xilinx, Arduino, Raspberry Pi. All making boards for editors with mutpile cores. PRAM Model and the BNI Thread for your custom BNI tasks. Such needed to fully test-bench a Concurrent Full Stack Development side for a Server inside a firmware Application.
+Via concurrency, 'slif' and 'slif' libraries double the combined input and output efficiency with three "Threads; Input, Output, Task." Expect a united trio, making developer / editors protytype board(s). xilinx, Arduino, Raspberry Pi. All making boards for editors with mutpile cores. PRAM Model and the BNI Thread for your custom BNI tasks. Such needed to fully test-bench a Concurrent Full Stack Development side for a Server inside a firmware Application.
 
 ---
 ## CONCURRENT Systems: 
@@ -46,33 +59,35 @@ A master by coursework with five specialisation electives, I propose Convener of
 
 ---
 ---
-## zinc : zinc::.*
+## slif : slif::.*
 ---
-### MutexQue : slif_mutex_que-1.3.0.jar.
-
-_DEPLOYS: libzinc_mutex_que.a_
-
+### MutexQue : slif_mutex_que, v-1.5.1.
+  
 Exclusive Cohesion Mutex Queue:   
 
 CLIB Request, Wait, Write-Read for 'ThreadId' at 'DataCluster'.
 
-Via concurrency, 'zinc' and 'slif' libraries double the combined input and output efficiency with three "Threads; Input, Output, Task." on Raspberry Pi & Arduino via respectivly. 
+Via concurrency, 'slif' and 'slif' libraries double the combined input and output efficiency with three "Threads; Input, Output, Task." on Raspberry Pi & Arduino via respectivly. 
 
 ---
-### CBOC : slif_cboc, v-1.2.0.
+### Stemisphore : slif_stemisphore, v-1.5.1. **UNDER DEVELOPMENT**
 
-_DEPLOYS: libzinc_stemisphore.a_
+System Bussing for slif Neural Hemisphoric Chip:
 
-Concurrent Bussing On A Chip / CLIB Concurrent System Bussing / Open Concurrent SCADA.
+CLIB Concurrent System Bussing.
+
+Open Concurrent SCADA.
 
 Triple MutexQue into a set/get data buffer of bus for route of paired junctions.
 
-MainStreamBussing: CLIB Compound of ExclusiveCohesionMutexQueue(s). An array of a single Bus with route array of Stations. A single Bus deploying an ExclusiveCohesionMutexQueue('AccessId_A=StationId','DataClusterId_A=BusId'), and each Station deploying an ExclusiveCohesionMutexQueue('AccessId_B','DataClusterId_B=StationId').
+MainStreamBussing: CLIB Compound of ExclusiveCohesionMutexQueue(s). An array of a single Bus with route array of Stations. 
+
+A single Bus deploying an ExclusiveCohesionMutexQueue('Handle_Id=BusId', 'AccessId_A=StationId4Mutex'), 
+
+and each Station deploying an ExclusiveCohesionMutexQueue('Handle_Id=StationId', 'AccessId_B=Thread4Mutex').
 
 ---
-### LaunchQue : slif_launch_que, v-1.2.0.
-
-_DEPLOYS: libzinc_launch_que.a_
+### LaunchQue : slif_launch_que, v-1.5.1.
 
 Left Hemisphore Task Launcher: 
 
@@ -82,31 +97,50 @@ Concurrency; Core, Post-Process.
 
 
 ---
-### LeftHemisphore : slif_epicentre. ***TEMPLATE for user Compilation*** ***UNDER DEVELOPMENT***
-
-_DEPLOYS: libzinc_epicentre.a_
-
+### LeftHemisphore : slif_epicentre, v-1.5.1. ***TEMPLATE for user Compilation*** **UNDER DEVELOPMENT**
+  
 Left Hemisphore Logic Task Result Deducer:      
 
 Consumer of spare threads.
 
-Super Computer for the modern Server. The below products are *suspected* of implementing packages similar to 'zinc' and 'slif' with independent I and O 64-bit pins.
- - [AI Supercomputer Based on NVIDIA® DGX Spark™ GB10 Platform](https://ipc.msi.com/product_detail/Industrial-Computer-Box-PC/AI-Supercomputer/EdgeXpert-MS-C931?utm_id=97757_v0_s00_e0_tv2&fbclid=IwY2xjawVwiQJleHRuA2FlbQIxMQBwZG9mAXNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR8f1ni7t3XtfDj8sZilJR8IRPD1M3ZHCdK7U5a4kxYa6k06k9BXj9Q5p06pmg_aem_V1r_xXIlCqnUz8xOJKPD4A)
- - [NVIDIA DGX Spark Founders Edition Mini PC, NVIDIA Blackwell](https://www.nvidia.com/en-au/products/workstations/dgx-spark/) 
+Left Hemisphore Logic Task Result Deducer: CLIB Concurrent Server with independent task threads and IO wrapper.
   
 **TEMPLATE for user Compilation**
 
 ---
-### ThreadsLog: ***UNDER DEVELOPMENT***
+### Server Shell : slif_server_assembly-1.5.1.-SNAPSHOT ***TEMPLATE for user Compilation*** **UNDER DEVELOPMENT**
+
+IMPLEMENTS:
+ - slif_mutex_que
+ - slif_launch_que
+ - slif_epicentre
+
+Injector / Extractor Shell - for a Super computer on a chip for the modern server.
+
+---
+### ThreadsLog: **UNDER DEVELOPMENT**
   
 Neural Chip Thread Logging:
      
 CLIB Console output via MutexQue, DataCluster is 'Console'.
 
 ---
-### RightHemisphore: ***UNDER DEVELOPMENT***
+### BNITT : zinc_bni_bnn_thread_tasks. **UNDER DEVELOPMENT**
+
+---
+### BNI : BNN : zinc_bni_bnn_archiving. **UNDER DEVELOPMENT**
+
+
+---
+### BNI : BNN : zinc_bni_bnn_design_suite. **UNDER DEVELOPMENT**
+
+
+---
+### RightHemisphore: **UNDER DEVELOPMENT**
   
 Wi-Fi hi and low bandwidth direct injection to a independent thread 'access-id (ThreadId)' of stemisphore.
+
+
 
 ---
 ---
@@ -127,63 +161,27 @@ cmake --build build
  - File - > New -> Project from Version Control.
  - URL : user entry 'https://github.com/OpenAvril/slif.git'
    
-Copy from CLion    'build/CLIB_ZincNeuralChip/libs/Control/libs/CLIB_MutexQue/libzinc_control_mutex_que.a'
+Copy from CLion    'build/CLIB_slifNeuralChip/libs/Control/libs/CLIB_MutexQue/libslif_control_mutex_que.a'
 
-Paste to IntelliJ  'src/main/java/libs/libzinc_control_mutex_que.a' 
+Paste to IntelliJ  'src/main/java/libs/libslif_control_mutex_que.a' 
 
 Copy from IntelliJ    'target/slif_mutex_que-1.0.jar'
 
 ---
 ---
 ## Using.
-
----
-### MutexQue.
-
-````
 import com.github.openavril.slif.MutexQue;
-````
 
-````
 MutexQue::generateProgram(sysThreadId);
-````
 
-````
-int* handleId = MutexQue::generateHandle(sysThreadId);
-````
+int* stat_REG_HandleId_For_PGM_slifMutexQue = MutexQue::generateHandle(sysThreadId);
 
-````
 MutexQue::reInitialiseHandle(sysThreadId, handleId, MAX_NUMBER_OF_THREADS_FOR_ACCESS);
-````
 
-````
 MutexQue::startByLock(sysThreadId, handleId, ACCESS_ID);
-````
 
-````
 MutexQue::endByUnlock(sysThreadId, handleId, ACCESS_ID);
-````
 
----
-### CBOC - Concurrent Bussing On Chip.
-
-````
-import com.github.openavril.slif.CBOC;
-````
-
----
-### Launch Que.
-
-````
-import com.github.openavril.slif.LaunchQue;
-````
-
----
-### Epicentre.
-
-````
-import com.github.openavril.slif.Epicentre;
-````
 
 ---
 ---
@@ -207,7 +205,7 @@ import com.github.openavril.slif.Epicentre;
   
   (4)C **Core_Injection**,
   
-// zinc_epicentre.
+// slif_epicentre.
 
   (5)D **concurrentTask(s)_1**,
   
@@ -239,11 +237,11 @@ thread => ***Input_Scanner*** || ***NETWORKING***
 
 thread => ***Core_Injection***
  
- (3) **zinc_epicentre : Stack_of_Input** *(HandleId_Stack_of_Input_R-W-Buffer = MutexQue::generateHandle())*,
+ (3) **slif_epicentre : Stack_of_Input** *(HandleId_Stack_of_Input_R-W-Buffer = MutexQue::generateHandle())*,
 
 thread => ***CONCURRENT***
  
- (4) **zinc_epicentre : Stack_of_Output** *(HandleId_Stack_of_Output_R-W-Buffer = MutexQue::generateHandle())*,
+ (4) **slif_epicentre : Stack_of_Output** *(HandleId_Stack_of_Output_R-W-Buffer = MutexQue::generateHandle())*,
 
 thread => ***Core_Extraction***,
  
@@ -255,7 +253,48 @@ thread => ***Ouput_Draw*** || ***NETWORKING***
 
 thread => **SIM_OUT**
 
+---
+## BNI : Binary Neural Inteligence.
 
+- 3x Zones: Id, Ego, SuperEgo.
+- 2x Hemisphores; Left, Right. per Zone, and 'x' number of Junctions to all parts of the Hemisphore.
+- [(x/2)^2 - (x/2)] number of Busses.
+
+---
+### In A Unified Image
+- **Id**                  : binary neural algorithms. : left hemisphore as self requested tasks, right hemisphore as communicated tasks; for 'slif_epicentre'.
+- **Ego**                 : binary neural controls.
+- **Super-Ego**           : binary neural Directive Feng Shui Karmas.
+
+
+---
+### Id : binary neural algorithms.
+slif_epicentre INJECTION paths:
+- left hemisphore as self requested tasks.
+- right hemisphore as communicated tasks.
+
+---
+### Ego : binary neural controls.
+- BOOLEAN states of "desire" = 'active', 'idle'., for all 'praise-Id' events.
+
+---
+### SuperEgo: binary neural Directive Feng Shui Karmas.
+- Scorpio - Trust in Truth.
+- Sagittarius - Intellect in Intuition.
+- Capricorn - Expression in Perception.
+- Aquarius - Wisdom in Thought.
+- Pisces - Flexible in Adapting.
+- Aries - Assertive in Motivation.
+- Taurus - Power in Momentum.
+- Gemini - Adaptable in Intellect.
+- Cancer - Comfort in Emotion.
+- Leo - Manifestation in Thought
+- Virgo - Interlect in Emotion.
+- Libra - Balance in Harmony.
+
+[PSUDOCODE Repository : Binary Neural Intelligence - Java.](https://github.com/OpenAvril/Binary-Neural-Intelligence)
+
+---
 ___
 ---
 ## Wrapper Imports and Native IO.  ***UNDER DEVELOPMENT***
