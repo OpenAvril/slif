@@ -70,7 +70,7 @@ CLIB Request, Wait, Write-Read for 'ThreadId' at 'DataCluster'.
 Via concurrency, 'slif' and 'slif' libraries double the combined input and output efficiency with three "Threads; Input, Output, Task." on Raspberry Pi & Arduino via respectivly. 
 
 ---
-### Stemisphore : slif_stemisphore, v-1.5.1. **UNDER DEVELOPMENT**
+### SystemBussing : slif_CBOC, v-1.5.1. **UNDER DEVELOPMENT**
 
 System Bussing for slif Neural Hemisphoric Chip:
 
