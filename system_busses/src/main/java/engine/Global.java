@@ -1,4 +1,9 @@
 package engine;
+import independent.BusTicket;
+
+import java.io.ByteArrayOutputStream;
+import java.io.IOException;
+import java.io.ObjectOutputStream;
 import java.nio.ByteBuffer;
 import java.util.LinkedList;
 
@@ -14,17 +19,27 @@ public class Global {
         stat_REG_boot0_DECLAIRE_Global(sysThreadId);
         System.out.printf("exiting Global()%n");
     }
-    public static StemTicket stat_CONVERT_ByteArray_To_ListOfParameterInByteArray(byte sysThreadId, byte[] byteArray) {
+    public static byte[] stat_CONVERT_ByteArray_To_ListOfParameterInByteArray(byte sysThreadId, byte[] byteArray) {
         System.out.printf("thread " + sysThreadId + " :: <= boolean : CBOC : Global : stat_CONVERT_ByteArray_To_ListOfParameterInByteArray(sysThreadId)" + ".%n");
-        StemTicket ticket = new StemTicket();
-        LinkedList<byte[]> listOfParameters = new LinkedList<byte[]>();
-        listOfParameters = (LinkedList<byte[]>) (Object) byteArray;
-        ticket.set_BusIdForJunctionPair(sysThreadId, Global.stat_CONVERT_ByteArray_To_Int8(sysThreadId, (byte[])Global.stat_CONVERT_ByteArray_To_ReverseByteArray(sysThreadId, listOfParameters.get(0))));
-        ticket.set_Arrival_JunctionId(sysThreadId, Global.stat_CONVERT_ByteArray_To_Int64(sysThreadId, (byte[])Global.stat_CONVERT_ByteArray_To_ReverseByteArray(sysThreadId, listOfParameters.get(1))));
-        ticket.set_Arrival_AccessId(sysThreadId, Global.stat_CONVERT_ByteArray_To_Int16(sysThreadId, (byte[])Global.stat_CONVERT_ByteArray_To_ReverseByteArray(sysThreadId, listOfParameters.get(2))));
-        ticket.set_Arrival_JunctionId(sysThreadId, Global.stat_CONVERT_ByteArray_To_Int64(sysThreadId, (byte[])Global.stat_CONVERT_ByteArray_To_ReverseByteArray(sysThreadId, listOfParameters.get(3))));
-        ticket.set_Arrival_AccessId(sysThreadId, Global.stat_CONVERT_ByteArray_To_Int16(sysThreadId, (byte[])Global.stat_CONVERT_ByteArray_To_ReverseByteArray(sysThreadId, listOfParameters.get(4))));
-        return ticket;
+        short busIdForRoute = Short.MAX_VALUE;
+        byte departureAccessId = Byte.MAX_VALUE;
+        long departureJunctionId = Long.MAX_VALUE;
+        long arrivalJunctionId = Long.MAX_VALUE;
+        byte arrivalAccessId = Byte.MAX_VALUE;
+        BusTicket ticket = new BusTicket(sysThreadId, busIdForRoute, departureAccessId, departureJunctionId, arrivalJunctionId, arrivalAccessId);
+        LinkedList<Object> listOfParameters = new LinkedList<Object>();
+        listOfParameters = (LinkedList<Object>) (Object) byteArray;
+        ticket.set_BusIdForJunctionPair(sysThreadId, Global.stat_CONVERT_ByteArray_To_Int16(sysThreadId, Global.stat_CONVERT_ByteArray_To_ReverseByteArray(sysThreadId, (byte[])listOfParameters.get(0))));
+        ticket.set_Arrival_AccessId(sysThreadId, Global.stat_CONVERT_ByteArray_To_Int8(sysThreadId, Global.stat_CONVERT_ByteArray_To_ReverseByteArray(sysThreadId, (byte[])listOfParameters.get(2))));
+        ticket.set_Arrival_JunctionId(sysThreadId, Global.stat_CONVERT_ByteArray_To_Int64(sysThreadId, Global.stat_CONVERT_ByteArray_To_ReverseByteArray(sysThreadId, (byte[])listOfParameters.get(1))));
+        ticket.set_Departure_JunctionId(sysThreadId, Global.stat_CONVERT_ByteArray_To_Int64(sysThreadId, Global.stat_CONVERT_ByteArray_To_ReverseByteArray(sysThreadId, (byte[])listOfParameters.get(3))));
+        ticket.set_Departure_AccessId(sysThreadId, Global.stat_CONVERT_ByteArray_To_Int8(sysThreadId, Global.stat_CONVERT_ByteArray_To_ReverseByteArray(sysThreadId, (byte[])listOfParameters.get(4))));
+        listOfParameters.add((Object)ticket.get_BusIdForJunctionPair(sysThreadId));
+        listOfParameters.add((Object)ticket.get_Arrival_AccessId(sysThreadId));
+        listOfParameters.add((Object)ticket.get_Arrival_JunctionId(sysThreadId));
+        listOfParameters.add((Object)ticket.get_Departure_JunctionId(sysThreadId));
+        listOfParameters.add((Object)ticket.get_Departure_AccessId(sysThreadId));
+        return (byte[])(Object)listOfParameters;
     }
     public static byte[] stat_CONVERT_ByteArray_To_ReverseByteArray(byte sysThreadId, byte[] buffer) {
         System.out.printf("thread " + sysThreadId + " :: <= boolean : CBOC : Global : stat_CONVERT_ByteArray_To_ReverseByteArray(sysThreadId)" + ".%n");
@@ -63,9 +78,9 @@ public class Global {
         System.out.printf("thread " + sysThreadId + " :: <= boolean : CBOC : Global : stat_CONVERT_ByteArray_To_Int8(sysThreadId)" + ".%n");
         return byteArray[0];
     }
-    public static int stat_CONVERT_ByteArray_To_Int16(byte sysThreadId, byte[] byteArray) {
+    public static short stat_CONVERT_ByteArray_To_Int16(byte sysThreadId, byte[] byteArray) {
         System.out.printf("thread " + sysThreadId + " :: <= boolean : CBOC : Global : stat_CONVERT_ByteArray_To_Int16(sysThreadId)" + ".%n");
-        return ByteBuffer.wrap(byteArray).getInt();
+        return ByteBuffer.wrap(byteArray).getShort();
     }
     public static long stat_CONVERT_ByteArray_To_Int64(byte sysThreadId, byte[] byteArray) {
         System.out.printf("thread " + sysThreadId + " :: <= boolean : CBOC : Global : stat_CONVERT_ByteArray_To_Int64(sysThreadId)" + ".%n");
@@ -75,9 +90,9 @@ public class Global {
         System.out.printf("thread " + sysThreadId + " :: <= boolean : CBOC : Global : stat_CONVERT_Int8_To_ByteArray(sysThreadId)" + ".%n");
         return ByteBuffer.allocate(Byte.BYTES).putLong(value).array();
     }
-    public static byte[] stat_CONVERT_Int16_To_ByteArray(byte sysThreadId, int value) {
+    public static byte[] stat_CONVERT_Int16_To_ByteArray(byte sysThreadId, short value) {
         System.out.printf("thread " + sysThreadId + " :: <= boolean : CBOC : Global : stat_CONVERT_Int16_To_ByteArray(sysThreadId)" + ".%n");
-        return ByteBuffer.allocate(Integer.BYTES).putLong(value).array();
+        return ByteBuffer.allocate(Integer.BYTES).putShort(value).array();
     }
     public static byte[] stat_CONVERT_Int64_To_ByteArray(byte sysThreadId, long value) {
         System.out.printf("thread " + sysThreadId + " :: <= boolean : CBOC : Global : stat_CONVERT_Int64_To_ByteArray(sysThreadId)" + ".%n");
