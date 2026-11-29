@@ -9,7 +9,7 @@
  - MutexQue : slif_mutex_que, v-1.5.1.
 
 ---
-- Stemisphore : slif_stemisphore, v-1.5.1 **UNDER DEVELOPMENT**
+- System Bussing : slif_CBOC, v-1.5.1 **UNDER DEVELOPMENT**
 
 ---
  - LaunchQue : slif_launch_que, v-1.5.1.
@@ -70,7 +70,7 @@ CLIB Request, Wait, Write-Read for 'ThreadId' at 'DataCluster'.
 Via concurrency, 'slif' and 'slif' libraries double the combined input and output efficiency with three "Threads; Input, Output, Task." on Raspberry Pi & Arduino via respectivly. 
 
 ---
-### SystemBussing : slif_CBOC, v-1.5.1. **UNDER DEVELOPMENT**
+### System Bussing : slif_CBOC, v-1.5.1. **UNDER DEVELOPMENT**
 
 System Bussing for slif Neural Hemisphoric Chip:
 
