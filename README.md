@@ -6,24 +6,19 @@
 ## slif Sub-packages.
 
 --- 
- - MutexQue : slif_mutex_que, v-1.4.5.
+ - MutexQue : slif_mutex_que, v-1.5.1.
 
 ---
- - LaunchQue : slif_launch_que, v-1.4.5.
+- Stemisphore : slif_stemisphore, v-1.5.1 **UNDER DEVELOPMENT**
 
 ---
+ - LaunchQue : slif_launch_que, v-1.5.1.
 
 ---
-## *UNDER DEVELOPMENT*
-
----
- - LeftHemisphore : slif_epicentre-1.4.5-SNAPSHOT ***TEMPLATE for user Compilation***
+ - LeftHemisphore : slif_epicentre-1.5.1-SNAPSHOT ***TEMPLATE for user Compilation*** **UNDER DEVELOPMENT**
  
 ---
- - Server Shell : slif_server_assembly-1.4.5-SNAPSHOT ***TEMPLATE for user Compilation***
-
----
- - Stemisphore : slif_stemisphore, v-1.2.x.
+ - Server Shell : slif_server_assembly-1.5.1-SNAPSHOT ***TEMPLATE for user Compilation*** **UNDER DEVELOPMENT**
  
 
 ---
@@ -66,7 +61,7 @@ A master by coursework with five specialisation electives, I propose Convener of
 ---
 ## slif : slif::.*
 ---
-### MutexQue : slif_mutex_que, v-1.2.0.
+### MutexQue : slif_mutex_que, v-1.5.1.
   
 Exclusive Cohesion Mutex Queue:   
 
@@ -75,7 +70,7 @@ CLIB Request, Wait, Write-Read for 'ThreadId' at 'DataCluster'.
 Via concurrency, 'slif' and 'slif' libraries double the combined input and output efficiency with three "Threads; Input, Output, Task." on Raspberry Pi & Arduino via respectivly. 
 
 ---
-### Stemisphore : slif_stemisphore, v-1.2.0.
+### Stemisphore : slif_stemisphore, v-1.5.1. **UNDER DEVELOPMENT**
 
 System Bussing for slif Neural Hemisphoric Chip:
 
@@ -92,7 +87,7 @@ A single Bus deploying an ExclusiveCohesionMutexQueue('Handle_Id=BusId', 'Access
 and each Station deploying an ExclusiveCohesionMutexQueue('Handle_Id=StationId', 'AccessId_B=Thread4Mutex').
 
 ---
-### LaunchQue : slif_launch_que, v-1.2.0.
+### LaunchQue : slif_launch_que, v-1.5.1.
 
 Left Hemisphore Task Launcher: 
 
@@ -102,7 +97,7 @@ Concurrency; Core, Post-Process.
 
 
 ---
-### LeftHemisphore : slif_epicentre. ***TEMPLATE for user Compilation*** ***UNDER DEVELOPMENT***
+### LeftHemisphore : slif_epicentre, v-1.5.1. ***TEMPLATE for user Compilation*** **UNDER DEVELOPMENT**
   
 Left Hemisphore Logic Task Result Deducer:      
 
@@ -113,7 +108,7 @@ Left Hemisphore Logic Task Result Deducer: CLIB Concurrent Server with independe
 **TEMPLATE for user Compilation**
 
 ---
-### Server Shell : slif_server_assembly-1.4.5-SNAPSHOT ***TEMPLATE for user Compilation*** ***UNDER DEVELOPMENT***
+### Server Shell : slif_server_assembly-1.5.1.-SNAPSHOT ***TEMPLATE for user Compilation*** **UNDER DEVELOPMENT**
 
 IMPLEMENTS:
  - slif_mutex_que
@@ -123,16 +118,29 @@ IMPLEMENTS:
 Injector / Extractor Shell - for a Super computer on a chip for the modern server.
 
 ---
-### ThreadsLog: ***UNDER DEVELOPMENT***
+### ThreadsLog: **UNDER DEVELOPMENT**
   
 Neural Chip Thread Logging:
      
 CLIB Console output via MutexQue, DataCluster is 'Console'.
 
 ---
-### RightHemisphore: ***UNDER DEVELOPMENT***
+### BNITT : zinc_bni_bnn_thread_tasks. **UNDER DEVELOPMENT**
+
+---
+### BNI : BNN : zinc_bni_bnn_archiving. **UNDER DEVELOPMENT**
+
+
+---
+### BNI : BNN : zinc_bni_bnn_design_suite. **UNDER DEVELOPMENT**
+
+
+---
+### RightHemisphore: **UNDER DEVELOPMENT**
   
 Wi-Fi hi and low bandwidth direct injection to a independent thread 'access-id (ThreadId)' of stemisphore.
+
+
 
 ---
 ---
@@ -245,7 +253,48 @@ thread => ***Ouput_Draw*** || ***NETWORKING***
 
 thread => **SIM_OUT**
 
+---
+## BNI : Binary Neural Inteligence.
 
+- 3x Zones: Id, Ego, SuperEgo.
+- 2x Hemisphores; Left, Right. per Zone, and 'x' number of Junctions to all parts of the Hemisphore.
+- [(x/2)^2 - (x/2)] number of Busses.
+
+---
+### In A Unified Image
+- **Id**                  : binary neural algorithms. : left hemisphore as self requested tasks, right hemisphore as communicated tasks; for 'slif_epicentre'.
+- **Ego**                 : binary neural controls.
+- **Super-Ego**           : binary neural Directive Feng Shui Karmas.
+
+
+---
+### Id : binary neural algorithms.
+slif_epicentre INJECTION paths:
+- left hemisphore as self requested tasks.
+- right hemisphore as communicated tasks.
+
+---
+### Ego : binary neural controls.
+- BOOLEAN states of "desire" = 'active', 'idle'., for all 'praise-Id' events.
+
+---
+### SuperEgo: binary neural Directive Feng Shui Karmas.
+- Scorpio - Trust in Truth.
+- Sagittarius - Intellect in Intuition.
+- Capricorn - Expression in Perception.
+- Aquarius - Wisdom in Thought.
+- Pisces - Flexible in Adapting.
+- Aries - Assertive in Motivation.
+- Taurus - Power in Momentum.
+- Gemini - Adaptable in Intellect.
+- Cancer - Comfort in Emotion.
+- Leo - Manifestation in Thought
+- Virgo - Interlect in Emotion.
+- Libra - Balance in Harmony.
+
+[PSUDOCODE Repository : Binary Neural Intelligence - Java.](https://github.com/OpenAvril/Binary-Neural-Intelligence)
+
+---
 ___
 ---
 ## Wrapper Imports and Native IO.  ***UNDER DEVELOPMENT***
