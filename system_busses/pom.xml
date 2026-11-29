@@ -3,11 +3,11 @@
   <modelVersion>4.0.0</modelVersion>
 
   <groupId>com.github.openavril.slif</groupId>
-  <artifactId>slif_stemisphore</artifactId>
-  <version>1.4.0</version>
+  <artifactId>slif_CBOC</artifactId>
+  <version>1.5.0</version>
   <packaging>jar</packaging>
 
-  <name>slif_stemisphore</name>
+  <name>slif_CBOC</name>
   <url>https://github.com/OpenAvril/slif</url>
 
   <properties>

@@ -1,16 +1,14 @@
 package libs;
-import engine.Global;
-public class IO_Stemisphore {
+
+public class CBOC {
     public static byte generateHandle(byte sysThreadId) {
-        byte result;
+        byte result = Byte.MAX_VALUE;
         try {
             result = Java_zinc_stemisphore.INSTANCE.generateHandle(sysThreadId);
         } catch (NoClassDefFoundError e) {
-            System.out.printf("thread " + sysThreadId + " :: NoClassDefFoundError : IO_Stemisphore : generateHandle(sysThreadId);.%n");
-            result = Byte.MAX_VALUE;
+            System.out.printf("thread " + sysThreadId + " :: NoClassDefFoundError : IO_Stemisphore : generateHandle(byte sysThreadId).%n");
         } catch (UnsatisfiedLinkError e) {
-            System.out.printf("thread " + sysThreadId + " :: NoClassDefFoundError : IO_Stemisphore : generateHandle(sysThreadId);.%n");
-            result = Byte.MAX_VALUE;
+            System.out.printf("thread " + sysThreadId + " :: NoClassDefFoundError : IO_Stemisphore : generateHandle(byte sysThreadId).%n");
         } catch (NullPointerException e) {
             throw new NullPointerException("NullPointerException : NoClassDefFoundError : IO_Stemisphore : generateHandle(sysThreadId);.%n");
         }
@@ -28,8 +26,9 @@ public class IO_Stemisphore {
         }
     }
     public static byte[] generateBusTicket(byte sysThreadId, short busIdForRoute, byte departureAccessId, long departureJunctionId, long arrivalJunctionId, byte arrivalAccessId) {
+        byte[] result = null;
         try {
-            Java_zinc_stemisphore.INSTANCE.generateBusTicket(sysThreadId, busIdForRoute, departureAccessId, departureJunctionId, arrivalJunctionId, arrivalAccessId);
+            result = Java_zinc_stemisphore.INSTANCE.generateBusTicket(sysThreadId, busIdForRoute, departureAccessId, departureJunctionId, arrivalJunctionId, arrivalAccessId);
         } catch (NoClassDefFoundError e) {
             System.out.printf("thread " + sysThreadId + " :: NoClassDefFoundError : IO_Stemisphore : generateBusTicket(byte sysThreadId, short busIdForRoute, byte departureAccessId, long departureJunctionId, long arrivalJunctionId, byte arrivalAccessId).%n");
         } catch (UnsatisfiedLinkError e) {
@@ -37,39 +36,42 @@ public class IO_Stemisphore {
         } catch (NullPointerException e) {
             throw new NullPointerException("NullPointerException : NoClassDefFoundError : IO_Stemisphore : generateBusTicket(byte sysThreadId, short busIdForRoute, byte departureAccessId, long departureJunctionId, long arrivalJunctionId, byte arrivalAccessId);.%n");
         }
+        return result;
     }
-    public static void load(byte sysThreadId, byte handleId, byte[] BusTicket, byte[] bytes_Cargo) {
+    public static void load(byte sysThreadId, byte handle_Id, byte[] StemTicket, byte[] bytes_Cargo) {
         try {
-            Java_zinc_stemisphore.INSTANCE.load(sysThreadId, handleId, Global.stat_CONVERT_ByteArray_To_ListOfParameterInByteArray(sysThreadId, BusTicket), bytes_Cargo);
+            Java_zinc_stemisphore.INSTANCE.load(sysThreadId, handle_Id, StemTicket, bytes_Cargo);
         } catch (NoClassDefFoundError e) {
-            System.out.printf("thread " + sysThreadId + " :: NoClassDefFoundError : IO_Stemisphore : load(byte sysThreadId, byte handleId, StemTicket StemTicket, byte[] bytes_Cargo).%n");
+            System.out.printf("thread " + sysThreadId + " :: NoClassDefFoundError : IO_Stemisphore : load(byte sysThreadId, byte handle_Id, byte[] StemTicket, byte[] bytes_Cargo).%n");
         } catch (UnsatisfiedLinkError e) {
-            System.out.printf("thread " + sysThreadId + " :: NoClassDefFoundError : IO_Stemisphore : load(byte sysThreadId, byte handleId, StemTicket StemTicket, byte[] bytes_Cargo).%n");
+            System.out.printf("thread " + sysThreadId + " :: NoClassDefFoundError : IO_Stemisphore : load(bbyte sysThreadId, byte handle_Id, byte[] StemTicket, byte[] bytes_Cargo).%n");
         } catch (NullPointerException e) {
-            throw new NullPointerException("NullPointerException : NoClassDefFoundError : IO_Stemisphore : load(sysThreadId, byte handleId, StemTicket StemTicket, byte[] bytes_Cargo);.%n");
+            throw new NullPointerException("NullPointerException : NoClassDefFoundError : IO_Stemisphore : load(byte sysThreadId, byte handle_Id, byte[] StemTicket, byte[] bytes_Cargo);.%n");
         }
     }
-    public static void reInitialiseHandle(byte sysThreadId, byte handleId, byte MAX_NUMBER_OF_JUNCTIONS) {
+    public static void reInitialiseHandle(byte sysThreadId, byte handle_Id, byte MAX_NUMBER_OF_JUNCTIONS) {
         try {
-            Java_zinc_stemisphore.INSTANCE.reInitialiseHandle(sysThreadId, handleId, MAX_NUMBER_OF_JUNCTIONS);
+            Java_zinc_stemisphore.INSTANCE.reInitialiseHandle(sysThreadId, handle_Id, MAX_NUMBER_OF_JUNCTIONS);
         } catch (NoClassDefFoundError e) {
-            System.out.printf("thread " + sysThreadId + " :: NoClassDefFoundError : IO_Stemisphore : reInitialiseHandle(byte sysThreadId, byte handleId, byte MAX_NUMBER_OF_JUNCTIONS).%n");
+            System.out.printf("thread " + sysThreadId + " :: NoClassDefFoundError : IO_Stemisphore : reInitialiseHandle(byte sysThreadId, byte handle_Id, byte MAX_NUMBER_OF_JUNCTIONS).%n");
         } catch (UnsatisfiedLinkError e) {
-            System.out.printf("thread " + sysThreadId + " :: NoClassDefFoundError : IO_Stemisphore : reInitialiseHandle(byte sysThreadId, byte handleId, byte MAX_NUMBER_OF_JUNCTIONS).%n");
+            System.out.printf("thread " + sysThreadId + " :: NoClassDefFoundError : IO_Stemisphore : reInitialiseHandle(byte sysThreadId, byte handle_Id, byte MAX_NUMBER_OF_JUNCTIONS).%n");
         } catch (NullPointerException e) {
-            throw new NullPointerException("NullPointerException : NoClassDefFoundError : IO_Stemisphore : reInitialiseHandle(sysThreadId, byte handleId, byte MAX_NUMBER_OF_JUNCTIONS);.%n");
+            throw new NullPointerException("NullPointerException : NoClassDefFoundError : IO_Stemisphore : reInitialiseHandle(byte sysThreadId, byte handle_Id, byte MAX_NUMBER_OF_JUNCTIONS);.%n");
         }
     }
-    public static byte[] unload(byte sysThreadId, byte handleId, byte[] BusTicket) {
+    public static byte[] unload(byte sysThreadId, byte handle_Id, byte[] StemTicket) {
+        byte[] result = null;
         try {
-            Java_zinc_stemisphore.INSTANCE.unload(sysThreadId, handleId, Global.stat_CONVERT_ByteArray_To_ListOfParameterInByteArray(sysThreadId, BusTicket));
+            result = Java_zinc_stemisphore.INSTANCE.unload(sysThreadId, handle_Id, StemTicket);
         } catch (NoClassDefFoundError e) {
-            System.out.printf("thread " + sysThreadId + " :: NoClassDefFoundError : IO_Stemisphore : unload(byte sysThreadId, byte handleId, StemTicket StemTicket).%n");
+            System.out.printf("thread " + sysThreadId + " :: NoClassDefFoundError : IO_Stemisphore : unload(byte sysThreadId, byte handle_Id, byte[] StemTicket).%n");
         } catch (UnsatisfiedLinkError e) {
-            System.out.printf("thread " + sysThreadId + " :: NoClassDefFoundError : IO_Stemisphore : unload(byte sysThreadId, byte handleId, StemTicket StemTicket).%n");
+            System.out.printf("thread " + sysThreadId + " :: NoClassDefFoundError : IO_Stemisphore : unload(byte sysThreadId, byte handle_Id, byte[] StemTicket).%n");
         } catch (NullPointerException e) {
-            throw new NullPointerException("NullPointerException : NoClassDefFoundError : IO_Stemisphore : unload(sysThreadId, byte handleId, StemTicket StemTicket);.%n");
+            throw new NullPointerException("NullPointerException : NoClassDefFoundError : IO_Stemisphore : unload(byte sysThreadId, byte handle_Id, byte[] StemTicket);.%n");
         }
+        return result;
     }
     public static void terminateProgram(byte sysThreadId) {
         try {

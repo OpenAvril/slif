@@ -19,7 +19,7 @@ public class Global {
         stat_REG_boot0_DECLAIRE_Global(sysThreadId);
         System.out.printf("exiting Global()%n");
     }
-    public static byte[] stat_CONVERT_ByteArray_To_ListOfParameterInByteArray(byte sysThreadId, byte[] byteArray) {
+    public static BusTicket stat_CONVERT_ByteArray_To_STRUCT_BusTicket(byte sysThreadId, byte[] byteArray) {
         System.out.printf("thread " + sysThreadId + " :: <= boolean : CBOC : Global : stat_CONVERT_ByteArray_To_ListOfParameterInByteArray(sysThreadId)" + ".%n");
         short busIdForRoute = Short.MAX_VALUE;
         byte departureAccessId = Byte.MAX_VALUE;
@@ -34,12 +34,7 @@ public class Global {
         ticket.set_Arrival_JunctionId(sysThreadId, Global.stat_CONVERT_ByteArray_To_Int64(sysThreadId, Global.stat_CONVERT_ByteArray_To_ReverseByteArray(sysThreadId, (byte[])listOfParameters.get(1))));
         ticket.set_Departure_JunctionId(sysThreadId, Global.stat_CONVERT_ByteArray_To_Int64(sysThreadId, Global.stat_CONVERT_ByteArray_To_ReverseByteArray(sysThreadId, (byte[])listOfParameters.get(3))));
         ticket.set_Departure_AccessId(sysThreadId, Global.stat_CONVERT_ByteArray_To_Int8(sysThreadId, Global.stat_CONVERT_ByteArray_To_ReverseByteArray(sysThreadId, (byte[])listOfParameters.get(4))));
-        listOfParameters.add((Object)ticket.get_BusIdForJunctionPair(sysThreadId));
-        listOfParameters.add((Object)ticket.get_Arrival_AccessId(sysThreadId));
-        listOfParameters.add((Object)ticket.get_Arrival_JunctionId(sysThreadId));
-        listOfParameters.add((Object)ticket.get_Departure_JunctionId(sysThreadId));
-        listOfParameters.add((Object)ticket.get_Departure_AccessId(sysThreadId));
-        return (byte[])(Object)listOfParameters;
+        return ticket;
     }
     public static byte[] stat_CONVERT_ByteArray_To_ReverseByteArray(byte sysThreadId, byte[] buffer) {
         System.out.printf("thread " + sysThreadId + " :: <= boolean : CBOC : Global : stat_CONVERT_ByteArray_To_ReverseByteArray(sysThreadId)" + ".%n");
@@ -97,6 +92,28 @@ public class Global {
     public static byte[] stat_CONVERT_Int64_To_ByteArray(byte sysThreadId, long value) {
         System.out.printf("thread " + sysThreadId + " :: <= boolean : CBOC : Global : stat_CONVERT_Int64_To_ByteArray(sysThreadId)" + ".%n");
         return ByteBuffer.allocate(Long.BYTES).putLong(value).array();
+    }
+    public static byte[] stat_CONVERT_STRUCT_BusTicket_To_ByteArray(byte sysThreadId, BusTicket ticket) {
+        System.out.printf("thread " + sysThreadId + " :: <= boolean : CBOC : Global : stat_CONVERT_ByteArray_To_ListOfParameterInByteArray(sysThreadId)" + ".%n");
+        LinkedList<Object> listOfParameters = new LinkedList<Object>();
+        listOfParameters.add((Object)Short.MAX_VALUE);
+        listOfParameters.add((Object)Byte.MAX_VALUE);
+        listOfParameters.add((Object)Long.MAX_VALUE);
+        listOfParameters.add((Object)Long.MAX_VALUE);
+        listOfParameters.add((Object)Byte.MAX_VALUE);
+        listOfParameters.add((Object)ticket.get_BusIdForJunctionPair(sysThreadId));
+        listOfParameters.add((Object)ticket.get_Arrival_AccessId(sysThreadId));
+        listOfParameters.add((Object)ticket.get_Arrival_JunctionId(sysThreadId));
+        listOfParameters.add((Object)ticket.get_Departure_JunctionId(sysThreadId));
+        listOfParameters.add((Object)ticket.get_Departure_AccessId(sysThreadId));
+        try (ByteArrayOutputStream bos = new ByteArrayOutputStream();
+            ObjectOutputStream oos = new ObjectOutputStream(bos)) {
+            oos.writeObject(listOfParameters);
+            oos.flush();
+            return bos.toByteArray();
+        } catch (IOException e) {
+            throw new RuntimeException(e);
+        }
     }
     public static void stat_CLASS_boot0_DECLAIRE_Global(byte sysThreadId) {
         System.out.printf("entered stat_CLASS_boot0_DECLAIRE_Global().%n");
