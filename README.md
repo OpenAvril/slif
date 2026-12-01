@@ -3,22 +3,24 @@
 ---
 
 ---
-## slif Sub-packages.
 
+## PUBLISHED:
 --- 
- - MutexQue : slif_mutex_que, v-1.5.1.
+ - MutexQue : slif_mutex_que, v-1.5.4.
 
+---
+- LaunchQue : slif_launch_que, v-1.5.4.
+
+
+## UNDER DEVELOPEMNT:
 ---
 - Stemisphore : slif_stemisphore, v-1.5.1 **UNDER DEVELOPMENT**
 
 ---
- - LaunchQue : slif_launch_que, v-1.5.1.
-
----
- - LeftHemisphore : slif_epicentre-1.5.1-SNAPSHOT ***TEMPLATE for user Compilation*** **UNDER DEVELOPMENT**
+ - LeftHemisphore : slif_epicentre-1.5.1-SNAPSHOT ***TEMPLATE for user Compilation***
  
 ---
- - Server Shell : slif_server_assembly-1.5.1-SNAPSHOT ***TEMPLATE for user Compilation*** **UNDER DEVELOPMENT**
+ - Server Shell : slif_server_assembly-1.5.1-SNAPSHOT ***TEMPLATE for user Compilation***
  
 
 ---

@@ -9,6 +9,7 @@
         <option value="$PROJECT_DIR$/launch_que/pom.xml" />
         <option value="$PROJECT_DIR$/epicentre/pom.xml" />
         <option value="$PROJECT_DIR$/system_busses/pom.xml" />
+        <option value="$PROJECT_DIR$/concurrent_bussing_on_chip/pom.xml" />
       </list>
     </option>
   </component>

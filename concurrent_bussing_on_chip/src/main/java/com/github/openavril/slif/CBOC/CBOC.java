@@ -1,4 +1,6 @@
-package libs;
+package com.github.openavril.slif.CBOC;
+
+import libs.Java_zinc_stemisphore;
 
 public class CBOC {
     public static byte generateHandle(byte sysThreadId) {
