@@ -1,0 +1,56 @@
+<changelist name="Uncommitted_changes_before_Update_at_12_1_26,_4_20 PM_[Changes]" date="1796106019499" recycled="true" deleted="true">
+  <option name="PATH" value="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_12_1_26,_4_20 PM_[Changes]/shelved.patch" />
+  <option name="DESCRIPTION" value="Uncommitted changes before Update at 12/1/26, 4:20 PM [Changes]" />
+  <binary>
+    <option name="AFTER_PATH" value="server_assembly/src/main/java/com/github/openavril/slif/server_assembly/libs/slif_launch_que-1.5.4.jar" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_12_1_26,_4_20 PM_[Changes]/slif_launch_que-1.5.4.jar" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value=".idea/shelf/Uncommitted_changes_before_Update_at_11_30_26,_7_16 PM_[Changes]/libzinc_launch_que.a" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_12_1_26,_4_20 PM_[Changes]/libzinc_launch_que.a" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="server_assembly/src/main/java/com/github/openavril/slif/server_assembly/libs/slif_epicentre-1.5.1-SNAPSHOT.jar" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_12_1_26,_4_20 PM_[Changes]/slif_epicentre-1.5.1-SNAPSHOT.jar" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="server_assembly/src/main/java/com/github/openavril/slif/server_assembly/libs/slif_mutex_que-1.5.4.jar" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_12_1_26,_4_20 PM_[Changes]/slif_mutex_que-1.5.4.jar" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="mutex_que/src/main/java/libs/libzinc_mutex_que.a" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_12_1_26,_4_20 PM_[Changes]/libzinc_mutex_que.a" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value=".idea/shelf/Uncommitted_changes_before_Update_at_11_30_26,_7_16 PM_[Changes]/slif_mutex_que-1.5.1.jar" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_12_1_26,_4_20 PM_[Changes]/slif_mutex_que-1.5.1.jar" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value=".idea/shelf/Uncommitted_changes_before_Update_at_11_30_26,_7_16 PM_[Changes]/libzinc_mutex_que.a" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_12_1_26,_4_20 PM_[Changes]/libzinc_mutex_que1.a" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="concurrent_bussing_on_chip/src/main/java/libs/libzinc_stemisphore.a" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_12_1_26,_4_20 PM_[Changes]/libzinc_stemisphore.a" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value=".idea/shelf/Uncommitted_changes_before_Update_at_11_30_26,_7_16 PM_[Changes]/libzinc_stemisphore.a" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_12_1_26,_4_20 PM_[Changes]/libzinc_stemisphore1.a" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value=".idea/shelf/Uncommitted_changes_before_Update_at_11_30_26,_7_16 PM_[Changes]/slif_launch_que-1.5.1.jar" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_12_1_26,_4_20 PM_[Changes]/slif_launch_que-1.5.1.jar" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value=".idea/shelf/Uncommitted_changes_before_Update_at_11_30_26,_7_16 PM_[Changes]/slif_epicentre-1.5.1-SNAPSHOT.jar" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_12_1_26,_4_20 PM_[Changes]/slif_epicentre-1.5.1-SNAPSHOT1.jar" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="launch_que/src/main/java/libs/libzinc_launch_que.a" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_12_1_26,_4_20 PM_[Changes]/libzinc_launch_que1.a" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="epicentre/src/main/java/libs/libzinc_epicentre.a" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_12_1_26,_4_20 PM_[Changes]/libzinc_epicentre.a" />
+  </binary>
+</changelist>
