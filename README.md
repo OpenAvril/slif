@@ -13,10 +13,10 @@
 - LaunchQue : slif_launch_que, v-1.5.4.
   _Deploys libzinc_launch_que.a_
 
-## UNDER DEVELOPEMNT:
+## UNDER DEVELOPMENT:
 ---
-- CBOC - Concurrent Bussing On Chip : slif_CBOC, v-1.5.1 **UNDER DEVELOPMENT**
-  _Deploys libzinc_stemisphore.a_
+ - CBOC - Concurrent Bussing On Chip : slif_CBOC, v-1.5.1 **UNDER DEVELOPMENT**
+   _Deploys libzinc_stemisphore.a_
 
 ---
  - Epicentre : slif_epicentre-1.5.1-SNAPSHOT ***TEMPLATE for user Compilation***

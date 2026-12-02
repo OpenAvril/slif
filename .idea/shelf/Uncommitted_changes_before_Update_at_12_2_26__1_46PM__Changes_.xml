@@ -1,0 +1,16 @@
+<changelist name="Uncommitted_changes_before_Update_at_12_2_26,_1_46 PM_[Changes]" date="1796183225956" recycled="true" deleted="true">
+  <option name="PATH" value="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_12_2_26,_1_46 PM_[Changes]/shelved.patch" />
+  <option name="DESCRIPTION" value="Uncommitted changes before Update at 12/2/26, 1:46 PM [Changes]" />
+  <binary>
+    <option name="AFTER_PATH" value="server_assembly/src/main/java/com/github/openavril/slif/server_assembly/libs/slif_mutex_que-1.5.4.jar" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_12_2_26,_1_46 PM_[Changes]/slif_mutex_que-1.5.4.jar" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="server_assembly/src/main/java/com/github/openavril/slif/server_assembly/libs/slif_launch_que-1.5.4.jar" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_12_2_26,_1_46 PM_[Changes]/slif_launch_que-1.5.4.jar" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="server_assembly/src/main/java/com/github/openavril/slif/server_assembly/libs/slif_epicentre-1.5.1-SNAPSHOT.jar" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_12_2_26,_1_46 PM_[Changes]/slif_epicentre-1.5.1-SNAPSHOT.jar" />
+  </binary>
+</changelist>
