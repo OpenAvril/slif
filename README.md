@@ -7,21 +7,26 @@
 ## PUBLISHED:
 --- 
  - MutexQue : slif_mutex_que, v-1.5.4.
+   _Deploys libzinc_mutex_que.a_
 
 ---
 - LaunchQue : slif_launch_que, v-1.5.4.
-
+  _Deploys libzinc_launch_que.a_
 
 ## UNDER DEVELOPEMNT:
 ---
-- Stemisphore : slif_stemisphore, v-1.5.1 **UNDER DEVELOPMENT**
+- CBOC - Concurrent Bussing On Chip : slif_CBOC, v-1.5.1 **UNDER DEVELOPMENT**
+  _Deploys libzinc_stemisphore.a_
 
 ---
- - LeftHemisphore : slif_epicentre-1.5.1-SNAPSHOT ***TEMPLATE for user Compilation***
- 
+ - Epicentre : slif_epicentre-1.5.1-SNAPSHOT ***TEMPLATE for user Compilation***
+   _Deploys libzinc_epicentre.a_ 
+
 ---
  - Server Shell : slif_server_assembly-1.5.1-SNAPSHOT ***TEMPLATE for user Compilation***
- 
+   _Deploys slif_epicentre-1.5.1-SNAPSHOT.jar_
+   _Deploys slif_launch_que-1.5.4.jar_
+   _Deploys slif_mutex_que-1.5.4.jar_
 
 ---
 

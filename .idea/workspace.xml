@@ -4,20 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b962a268-f1f7-4c13-b799-c40e7ab002d8" name="Changes" comment="PUBLISHING_2026_12_01_1617, &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, Implementation, Testing, Review.:-&gt; **Published**.&#10;&#10;---&#10;PUBLISHED: PUBLISHING_2026_12_01_1617.&#10; - slif_mutex_que-1.5.4.jar&#10; - slif_launch_que-1.5.4.jar&#10;&#10;BUILD:&#10; - slif_stemisphore-1.5.1.jar&#10; - slif_epicentre-1.5.1-SNAPSHOT.jar&#10; - server_assembly-1.5.1-SNAPSHOT.jar&#10; &#10;---&#10;---">
-      <change afterPath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_11_30_26,_7_16 PM_[Changes]/libzinc_launch_que.a" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_11_30_26,_7_16 PM_[Changes]/libzinc_mutex_que.a" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_11_30_26,_7_16 PM_[Changes]/libzinc_stemisphore.a" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_11_30_26,_7_16 PM_[Changes]/slif_epicentre-1.5.1-SNAPSHOT.jar" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_11_30_26,_7_16 PM_[Changes]/slif_launch_que-1.5.1.jar" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_11_30_26,_7_16 PM_[Changes]/slif_mutex_que-1.5.1.jar" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/concurrent_bussing_on_chip/src/main/java/libs/libzinc_stemisphore.a" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/epicentre/src/main/java/libs/libzinc_epicentre.a" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/launch_que/src/main/java/libs/libzinc_launch_que.a" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mutex_que/src/main/java/libs/libzinc_mutex_que.a" afterDir="false" />
+    <list default="true" id="b962a268-f1f7-4c13-b799-c40e7ab002d8" name="Changes" comment="PUBLISHED_2026_12_01_1630, &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, Implementation, Testing, Review.:-&gt; **Published**.&#10;&#10;---&#10;PUBLISHED: PUBLISHED_2026_12_01_1630.&#10; - slif_mutex_que-1.5.4.jar&#10; - slif_launch_que-1.5.4.jar&#10;&#10;BUILD:&#10; - slif_stemisphore-1.5.1.jar&#10; - slif_epicentre-1.5.1-SNAPSHOT.jar&#10; - server_assembly-1.5.1-SNAPSHOT.jar&#10; &#10;---&#10;---">
       <change afterPath="$PROJECT_DIR$/server_assembly/src/main/java/com/github/openavril/slif/server_assembly/libs/slif_epicentre-1.5.1-SNAPSHOT.jar" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/server_assembly/src/main/java/com/github/openavril/slif/server_assembly/libs/slif_launch_que-1.5.4.jar" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/server_assembly/src/main/java/com/github/openavril/slif/server_assembly/libs/slif_mutex_que-1.5.4.jar" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -60,41 +52,42 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.Main.executor": "Run",
-    "Maven.slif_CBOC [clean].executor": "Run",
-    "Maven.slif_CBOC [package].executor": "Run",
-    "Maven.slif_epicentre [clean].executor": "Run",
-    "Maven.slif_epicentre [package].executor": "Run",
-    "Maven.slif_launch_que [clean].executor": "Run",
-    "Maven.slif_launch_que [package].executor": "Run",
-    "Maven.slif_mutex_que [clean].executor": "Run",
-    "Maven.slif_mutex_que [package].executor": "Run",
-    "Maven.slif_server_assembly [clean].executor": "Run",
-    "Maven.slif_server_assembly [package].executor": "Run",
-    "Maven.slif_server_sssembly [clean].executor": "Run",
-    "Maven.slif_server_sssembly [package].executor": "Run",
-    "Maven.slif_stemisphore [clean].executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "DEVELOPMENT",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/home/brenton-james/IdeaProjects/slif/server_assembly/src/main/java/com/github/openavril/slif/server_assembly/libs",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "project.structure.last.edited": "Project",
-    "project.structure.proportion": "0.15",
-    "project.structure.side.proportion": "0.2",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Maven.slif_CBOC [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.slif_CBOC [package].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.slif_epicentre [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.slif_epicentre [package].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.slif_launch_que [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.slif_launch_que [package].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.slif_mutex_que [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.slif_mutex_que [package].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.slif_server_assembly [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.slif_server_assembly [package].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.slif_server_sssembly [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.slif_server_sssembly [package].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.slif_stemisphore [clean].executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/brenton-james/IdeaProjects/slif/slif/server_assembly/src/main/java/com/github/openavril/slif/server_assembly/libs&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/server_assembly/src/main/java/com/github/openavril/slif/server_assembly/libs" />
@@ -151,6 +144,7 @@
       <workItem from="1795831912654" duration="20652000" />
       <workItem from="1795864258286" duration="2333000" />
       <workItem from="1795925750487" duration="11980000" />
+      <workItem from="1796170910523" duration="355000" />
     </task>
     <task id="LOCAL-00001" summary="DEVELOPMENT_2026_11_21_1323 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;PHASE: Design, Implementation, **Testing**, *Review*.&#10;&#10;---&#10;BUILT: DEVELOPMENT_2026_11_21_1323.&#10; - slif_mutex_que-1.3.0.jar&#10; - slif_launch_que-1.3.0.jar&#10; - slif_epicentre-1.3.0-SNAPSHOT.jar (Testbench)&#10;&#10;---&#10;TODO: &#10; - LIBRARIES:&#10;   - server_assembly-x.x.x.jar&#10;&#10;---&#10;---">
       <option name="closed" value="true" />
@@ -368,7 +362,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796105997049</updated>
     </task>
-    <option name="localTasksCounter" value="28" />
+    <task id="LOCAL-00028" summary="PUBLISHED_2026_12_01_1630, &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, Implementation, Testing, Review.:-&gt; **Published**.&#10;&#10;---&#10;PUBLISHED: PUBLISHED_2026_12_01_1630.&#10; - slif_mutex_que-1.5.4.jar&#10; - slif_launch_que-1.5.4.jar&#10;&#10;BUILD:&#10; - slif_stemisphore-1.5.1.jar&#10; - slif_epicentre-1.5.1-SNAPSHOT.jar&#10; - server_assembly-1.5.1-SNAPSHOT.jar&#10; &#10;---&#10;---">
+      <option name="closed" value="true" />
+      <created>1796106646081</created>
+      <option name="number" value="00028" />
+      <option name="presentableId" value="LOCAL-00028" />
+      <option name="project" value="LOCAL" />
+      <updated>1796106646081</updated>
+    </task>
+    <option name="localTasksCounter" value="29" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -399,7 +401,8 @@
     <MESSAGE value="DEVELOPMENT_2026_11_29_1949, &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review.&#10;&#10;---&#10;BUILT: DEVELOPMENT_2026_11_29_1949.&#10; - slif_mutex_que-1.5.1.jar&#10; - slif_launch_que-1.5.1.jar&#10; - slif_stemisphore-1.5.1.jar&#10; - slif_epicentre-1.5.1-SNAPSHOT.jar&#10; - server_assembly-1.5.1-SNAPSHOT.jar&#10; &#10;---&#10;IMPLEMENTED:&#10; - boot.&#10;   - slif_mutex_que-1.5.1.jar&#10;   - slif_launch_que-1.5.1.jar&#10;   - slif_stemisphore-1.5.1.jar **UNDER DEVELOPMENT**&#10;   - slif_epicentre-1.5.1-SNAPSHOT.jar **UNDER DEVELOPMENT**&#10;   - server_assembly-1.5.1-SNAPSHOT.jar **UNDER DEVELOPMENT**&#10;   &#10;---&#10;TODO:&#10; - TEST-BENCH of **UNDER DEVELOPMENT**&#10; - PUBLISHING of **UNDER DEVELOPMENT**&#10;&#10;---&#10;---" />
     <MESSAGE value="DEVELOPMENT_2026_11_29_1957, &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review.&#10;&#10;---&#10;BUILT: DEVELOPMENT_2026_11_29_1957.&#10; - slif_mutex_que-1.5.1.jar&#10; - slif_launch_que-1.5.1.jar&#10; - slif_stemisphore-1.5.1.jar&#10; - slif_epicentre-1.5.1-SNAPSHOT.jar&#10; - server_assembly-1.5.1-SNAPSHOT.jar&#10;&#10;---&#10;IMPLEMENTED:&#10; - boot.&#10;   - slif_mutex_que-1.5.1.jar&#10;   - slif_launch_que-1.5.1.jar&#10;   - slif_stemisphore-1.5.1.jar **UNDER DEVELOPMENT**&#10;   - slif_epicentre-1.5.1-SNAPSHOT.jar **UNDER DEVELOPMENT**&#10;   - server_assembly-1.5.1-SNAPSHOT.jar **UNDER DEVELOPMENT**&#10;&#10;---&#10;TODO:&#10; - TEST-BENCH of **UNDER DEVELOPMENT**&#10; - PUBLISHING of **UNDER DEVELOPMENT**&#10;&#10;---&#10;---" />
     <MESSAGE value="PUBLISHING_2026_12_01_1617, &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, Implementation, Testing, Review.:-&gt; **Published**.&#10;&#10;---&#10;PUBLISHED: PUBLISHING_2026_12_01_1617.&#10; - slif_mutex_que-1.5.4.jar&#10; - slif_launch_que-1.5.4.jar&#10;&#10;BUILD:&#10; - slif_stemisphore-1.5.1.jar&#10; - slif_epicentre-1.5.1-SNAPSHOT.jar&#10; - server_assembly-1.5.1-SNAPSHOT.jar&#10; &#10;---&#10;---" />
-    <option name="LAST_COMMIT_MESSAGE" value="PUBLISHING_2026_12_01_1617, &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, Implementation, Testing, Review.:-&gt; **Published**.&#10;&#10;---&#10;PUBLISHED: PUBLISHING_2026_12_01_1617.&#10; - slif_mutex_que-1.5.4.jar&#10; - slif_launch_que-1.5.4.jar&#10;&#10;BUILD:&#10; - slif_stemisphore-1.5.1.jar&#10; - slif_epicentre-1.5.1-SNAPSHOT.jar&#10; - server_assembly-1.5.1-SNAPSHOT.jar&#10; &#10;---&#10;---" />
+    <MESSAGE value="PUBLISHED_2026_12_01_1630, &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, Implementation, Testing, Review.:-&gt; **Published**.&#10;&#10;---&#10;PUBLISHED: PUBLISHED_2026_12_01_1630.&#10; - slif_mutex_que-1.5.4.jar&#10; - slif_launch_que-1.5.4.jar&#10;&#10;BUILD:&#10; - slif_stemisphore-1.5.1.jar&#10; - slif_epicentre-1.5.1-SNAPSHOT.jar&#10; - server_assembly-1.5.1-SNAPSHOT.jar&#10; &#10;---&#10;---" />
+    <option name="LAST_COMMIT_MESSAGE" value="PUBLISHED_2026_12_01_1630, &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, Implementation, Testing, Review.:-&gt; **Published**.&#10;&#10;---&#10;PUBLISHED: PUBLISHED_2026_12_01_1630.&#10; - slif_mutex_que-1.5.4.jar&#10; - slif_launch_que-1.5.4.jar&#10;&#10;BUILD:&#10; - slif_stemisphore-1.5.1.jar&#10; - slif_epicentre-1.5.1-SNAPSHOT.jar&#10; - server_assembly-1.5.1-SNAPSHOT.jar&#10; &#10;---&#10;---" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
