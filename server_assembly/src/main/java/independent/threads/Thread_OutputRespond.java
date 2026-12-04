@@ -3,7 +3,7 @@ import com.github.openavril.slif.Epicentre;
 import com.github.openavril.slif.MutexQue;
 import engine.Framework;
 import engine.Global;
-import independent.Output;
+import independent.concurrent_interput_request_packet.Output;
 import independent.praise_sets.*;
 import java.util.LinkedList;
 public class Thread_OutputRespond {

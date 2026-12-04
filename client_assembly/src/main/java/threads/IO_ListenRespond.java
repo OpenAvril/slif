@@ -11,10 +11,10 @@ import static SIMULATION.Simulation._SIM_stat_REG_output_Sample;
 
 public class IO_ListenRespond
 {
-    private static byte[] _stat_REG_Buffer_For_Input;
-    private static byte[] _stat_REG_Buffer_For_Ouput;
-    public static boolean _stat_REG_flag__isNewInputReady;
-    public static boolean _stat_REG_flag__isNewOutputReady;
+    private static byte[] stat_REG_Buffer_For_Input;
+    private static byte[] stat_REG_Buffer_For_Ouput;
+    public static boolean stat_REG_flag__isNewInputReady;
+    public static boolean stat_REG_flag__isNewOutputReady;
     // public.
     public IO_ListenRespond() {
         stat_CLASS_boot0_DECLAIRE_IO_ListenRespond();
@@ -308,64 +308,64 @@ public class IO_ListenRespond
     }
     private static void stat_REG_boot1_DEFINE_Buffer__Input() {
         System.out.printf("entered stat_REG_boot1_DEFINE_Buffer__Input().%n");
-        _stat_REG_Buffer_For_Input = null;
+        stat_REG_Buffer_For_Input = null;
         System.out.printf("exiting stat_REG_boot1_DEFINE_Buffer__Input().%n");
     }
     private static void stat_REG_boot1_DEFINE_Buffer__Ouput() {
         System.out.printf("entered stat_REG_boot1_DEFINE_Buffer__Ouput().%n");
-        _stat_REG_Buffer_For_Ouput = null;
+        stat_REG_Buffer_For_Ouput = null;
         System.out.printf("exiting stat_REG_boot1_DEFINE_Buffer__Ouput().%n");
     }
     private static void stat_REG_boot2_SUBSTANTIATE_Buffer__Input() {
-        _stat_REG_Buffer_For_Input = new byte[1024];
-        for(int index = 0; index < _stat_REG_Buffer_For_Input.length; index++) {
-            _stat_REG_Buffer_For_Input[index] = Byte.MAX_VALUE;
+        stat_REG_Buffer_For_Input = new byte[1024];
+        for(int index = 0; index < stat_REG_Buffer_For_Input.length; index++) {
+            stat_REG_Buffer_For_Input[index] = Byte.MAX_VALUE;
         }
     }
     private static void stat_REG_boot2_SUBSTANTIATE_Buffer__Ouput() {
-        _stat_REG_Buffer_For_Ouput = new byte[1024];
-        for(int index = 0; index < _stat_REG_Buffer_For_Ouput.length; index++) {
-            _stat_REG_Buffer_For_Ouput[index] = Byte.MAX_VALUE;
+        stat_REG_Buffer_For_Ouput = new byte[1024];
+        for(int index = 0; index < stat_REG_Buffer_For_Ouput.length; index++) {
+            stat_REG_Buffer_For_Ouput[index] = Byte.MAX_VALUE;
         }
     }
     private static void stat_REG_boot2_SUBSTANTIATE_flag__isNewInputReady() {
-        _stat_REG_flag__isNewInputReady = true;
+        stat_REG_flag__isNewInputReady = true;
     }
     private static void stat_REG_boot2_SUBSTANTIATE_flag__isNewOutputReady() {
-        _stat_REG_flag__isNewOutputReady = true;
+        stat_REG_flag__isNewOutputReady = true;
     }
     private static void stat_REG_boot3_INITIALISE_Buffer__Input(Input structDEFAULT_Input) {
-        for(int index = 0; index < _stat_REG_Buffer_For_Input.length; index++) {
-            _stat_REG_Buffer_For_Input[index] = 0;
+        for(int index = 0; index < stat_REG_Buffer_For_Input.length; index++) {
+            stat_REG_Buffer_For_Input[index] = 0;
         }
     }
     private static void stat_REG_boot3_INITIALISE_Buffer__Ouput(Output structDEFAULT_Output) {
-        for(int index = 0; index < _stat_REG_Buffer_For_Ouput.length; index++) {
-            _stat_REG_Buffer_For_Ouput[index] = 0;
+        for(int index = 0; index < stat_REG_Buffer_For_Ouput.length; index++) {
+            stat_REG_Buffer_For_Ouput[index] = 0;
         }
     }
     private static void stat_REG_boot3_INITIALISE_flag__isNewInputReady() {
-        _stat_REG_flag__isNewInputReady = false;
+        stat_REG_flag__isNewInputReady = false;
     }
     private static void stat_REG_boot3_INITIALISE_flag__isNewOutputReady() {
-        _stat_REG_flag__isNewOutputReady = false;
+        stat_REG_flag__isNewOutputReady = false;
     }
     private static byte[] stat_REG_get_Buffer__Input() {
-        return _stat_REG_Buffer_For_Input;
+        return stat_REG_Buffer_For_Input;
     }
     private static byte[] stat_REG_get_Buffer__Ouput() {
-        return _stat_REG_Buffer_For_Ouput;
+        return stat_REG_Buffer_For_Ouput;
     }
     private static boolean stat_REG_get_flag__isNewInputReady() {
-        return _stat_REG_flag__isNewInputReady;
+        return stat_REG_flag__isNewInputReady;
     }
     private static boolean stat_REG_get_flag__isNewOutputReady() {
-        return _stat_REG_flag__isNewOutputReady;
+        return stat_REG_flag__isNewOutputReady;
     }
     private static void stat_REG_set_flag__isNewInputReady(boolean value) {
-        _stat_REG_flag__isNewInputReady = value;
+        stat_REG_flag__isNewInputReady = value;
     }
     private static void stat_REG_set_flag__isNewOutputReady(boolean value) {
-        _stat_REG_flag__isNewOutputReady  = value;
+        stat_REG_flag__isNewOutputReady  = value;
     }
 }

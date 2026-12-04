@@ -17,21 +17,21 @@ import java.util.Scanner;
 public class Simulation
 {
     private static Framework obj;
-    public static Input _SIM_stat_REG_input_Sample;
-    public static Output _SIM_stat_REG_output_Sample;
-    private static Scanner _stat_REG_scanner;
-    public Simulation(Framework obj, Input _DEFAULT_inputSample, Output _DEFAULT_outputSample)
+    public static Input SIM_stat_REG_input_Sample;
+    public static Output SIM_stat_REG_output_Sample;
+    private static Scanner stat_REG_scanner;
+    public Simulation(Framework obj, Input DEFAULT_inputSample, Output DEFAULT_outputSample)
     {
-        _SIM_stat_REG_input_Sample = null;
-        _SIM_stat_REG_input_Sample = _DEFAULT_inputSample;
-        _SIM_stat_REG_input_Sample.dyn_REG_boot2_SUBSTANTIATE_Input();
-        _SIM_stat_REG_input_Sample = _DEFAULT_inputSample;
-        _SIM_stat_REG_output_Sample = null;
-        _SIM_stat_REG_output_Sample = _DEFAULT_outputSample;
-        _SIM_stat_REG_output_Sample.dyn_REG_boot2_SUBSTANTIATE_Output();
-        _SIM_stat_REG_output_Sample = _DEFAULT_outputSample;
-        _stat_REG_scanner = null;
-        _stat_REG_scanner = new Scanner(System.in);
+        SIM_stat_REG_input_Sample = null;
+        SIM_stat_REG_input_Sample = DEFAULT_inputSample;
+        SIM_stat_REG_input_Sample.dyn_REG_boot2_SUBSTANTIATE_Input();
+        SIM_stat_REG_input_Sample = DEFAULT_inputSample;
+        SIM_stat_REG_output_Sample = null;
+        SIM_stat_REG_output_Sample = DEFAULT_outputSample;
+        SIM_stat_REG_output_Sample.dyn_REG_boot2_SUBSTANTIATE_Output();
+        SIM_stat_REG_output_Sample = DEFAULT_outputSample;
+        stat_REG_scanner = null;
+        stat_REG_scanner = new Scanner(System.in);
     }
     public void Thread_Input_Peripheral_Scanner(Framework obj, byte threadId) {
         System.out.printf("thread " + threadId + ": Enter THREAD member function on thread.%n");
@@ -157,12 +157,12 @@ public class Simulation
     }
     public static void Terminate_stat_REG_scanner()
     {
-        _stat_REG_scanner.close();
+        stat_REG_scanner.close();
     }
     public static void Get_Praise_Event_Id_And_Data(Input input) {
         WriteQue_SimulationIO.app_FUNCT_write_Start(0);//SIMULATION
         System.out.printf("Enter PraiseEventId: ");
-        long praiseEventId = _stat_REG_scanner.nextInt(); // Program waits here
+        long praiseEventId = stat_REG_scanner.nextInt(); // Program waits here
         input.dyn_REG_set_Input_praiseId(praiseEventId);
         input.dyn_REG_set_InputSubset(obj, praiseEventId);
         switch((int) input.dyn_REG_get_Input_praiseId())
@@ -241,19 +241,19 @@ public class Simulation
         stat_CLASS_boot1_DEFINE_SIMULATION__stat_REG_input_Sample();
     }
     private static void stat_CLASS_boot1_DEFINE_SIMULATION__stat_REG_input_Sample() {
-        _SIM_stat_REG_input_Sample = null;
+        SIM_stat_REG_input_Sample = null;
     }
     public void stat_REG_boot2_SUBSTANTIATE__SIMULATION(Input sample) {
         stat_REG_boot2_SUBSTANTIATE__SIMULATION__SIM_stat_REG_input_Sample(sample);
     }
     private static void stat_REG_boot2_SUBSTANTIATE__SIMULATION__SIM_stat_REG_input_Sample(Input sample) {
         sample.dyn_REG_boot2_SUBSTANTIATE_Input();
-        _SIM_stat_REG_input_Sample = sample;
+        SIM_stat_REG_input_Sample = sample;
     }
     public void stat_REG_boot3_INITIALISE__SIMULATION(Input sample) {
         stat_REG_boot3_INITIALISE__SIMULATION__SIM_stat_REG_input_Sample(sample);
     }
     private static void stat_REG_boot3_INITIALISE__SIMULATION__SIM_stat_REG_input_Sample(Input sample) {
-        _SIM_stat_REG_input_Sample = sample;
+        SIM_stat_REG_input_Sample = sample;
     }
 }

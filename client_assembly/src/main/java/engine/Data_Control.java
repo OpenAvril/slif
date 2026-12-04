@@ -11,11 +11,11 @@ import structs.praise_sets.Output_praise2;
 import structs.praise_sets.Output_praise3;
 public class Data_Control
 {
-    static private boolean[] _stat_REG_Flag_Array_Of_IsWaitingOnPraiseDoWork;
-    static private boolean _stat_REG_StateWRITE_doublebuffer_Client_InputSend;
-    static private boolean _stat_REG_StateWRITE_doublebuffer_Client_OutputRecieve;
-    static private boolean _stat_REG_FlagIsLoaded_Stack_Client_InputSend;
-    static private boolean _stat_REG_FlagIsLoaded_Stack_Client_OutputRecieve;
+    static private boolean[] stat_REG_Flag_Array_Of_IsWaitingOnPraiseDoWork;
+    static private boolean stat_REG_StateWRITE_doublebuffer_Client_InputSend;
+    static private boolean stat_REG_StateWRITE_doublebuffer_Client_OutputRecieve;
+    static private boolean stat_REG_FlagIsLoaded_Stack_Client_InputSend;
+    static private boolean stat_REG_FlagIsLoaded_Stack_Client_OutputRecieve;
     // public.
     public Data_Control()
     {
@@ -207,101 +207,101 @@ public class Data_Control
     static private void stat_REG_boot2_SUBSTANTIATE_doublebuffer_Client_InputSend()
     {
         System.out.printf("entered stat_REG_boot2_SUBSTANTIATE_doublebuffer_Client_InputSend().%n");//TESTBENCH
-        _stat_REG_StateWRITE_doublebuffer_Client_InputSend = true;
+        stat_REG_StateWRITE_doublebuffer_Client_InputSend = true;
         System.out.printf("exiting stat_REG_boot2_SUBSTANTIATE_doublebuffer_Client_InputSend().%n");//TESTBENCH
     }
     static private void stat_REG_boot2_SUBSTANTIATE_doublebuffer_Client_OutputRecieve()
     {
         System.out.printf("entered stat_REG_boot2_SUBSTANTIATE_doublebuffer_Client_OutputRecieve().%n");//TESTBENCH
-        _stat_REG_StateWRITE_doublebuffer_Client_OutputRecieve = true;
+        stat_REG_StateWRITE_doublebuffer_Client_OutputRecieve = true;
         System.out.printf("exiting stat_REG_boot2_SUBSTANTIATE_doublebuffer_Client_OutputRecieve().%n");//TESTBENCH
     }
     static private void stat_REG_boot2_SUBSTANTIATE_Flag_Array_Of_IsWaitingOnPraiseDoWork(Framework obj)
     {
         System.out.printf("entered stat_REG_boot2_SUBSTANTIATE_Flag_Array_Of_IsWaitingOnPraiseDoWork().%n");//TESTBENCH
-        _stat_REG_Flag_Array_Of_IsWaitingOnPraiseDoWork = new boolean[obj.dyn_CLASS_get_Global().dyn_REG_get_numberOfPraises()];
+        stat_REG_Flag_Array_Of_IsWaitingOnPraiseDoWork = new boolean[obj.dyn_CLASS_get_Global().dyn_REG_get_numberOfPraises()];
         System.out.printf("exiting stat_REG_boot2_SUBSTANTIATE_Flag_Array_Of_IsWaitingOnPraiseDoWork().%n");//TESTBENCH
     }
     static private void stat_REG_boot2_SUBSTANTIATE_Stack_Client_InputSend()
     {
         System.out.printf("entered stat_REG_boot2_SUBSTANTIATE_Stack_Client_InputSend().%n");//TESTBENCH
-        _stat_REG_FlagIsLoaded_Stack_Client_InputSend = true;
+        stat_REG_FlagIsLoaded_Stack_Client_InputSend = true;
         System.out.printf("exiting stat_REG_boot2_SUBSTANTIATE_Stack_Client_InputSend().%n");//TESTBENCH
     }
     static private void stat_REG_boot2_SUBSTANTIATE_Stack_Client_OutputRecieve()
     {
         System.out.printf("entered stat_REG_boot2_SUBSTANTIATE_Stack_Client_OutputRecieve().%n");//TESTBENCH
-        _stat_REG_FlagIsLoaded_Stack_Client_OutputRecieve = true;
+        stat_REG_FlagIsLoaded_Stack_Client_OutputRecieve = true;
         System.out.printf("exiting stat_REG_boot2_SUBSTANTIATE_Stack_Client_OutputRecieve().%n");//TESTBENCH
     }
     static private void stat_REG_boot3_INITIALISE_doublebuffer_Client_InputSend()
     {
         System.out.printf("entered stat_REG_boot3_INITIALISE_doublebuffer_Client_InputSend().%n");//TESTBENCH
-        _stat_REG_StateWRITE_doublebuffer_Client_InputSend = false;
+        stat_REG_StateWRITE_doublebuffer_Client_InputSend = false;
         System.out.printf("exiting stat_REG_boot3_INITIALISE_doublebuffer_Client_InputSend().%n");//TESTBENCH
     }
     static private void stat_REG_boot3_INITIALISE_doublebuffer_Client_OutputRecieve()
     {
         System.out.printf("entered stat_REG_boot3_INITIALISE_doublebuffer_Client_OutputRecieve().%n");//TESTBENCH
-        _stat_REG_StateWRITE_doublebuffer_Client_OutputRecieve = false;
+        stat_REG_StateWRITE_doublebuffer_Client_OutputRecieve = false;
         System.out.printf("exiting stat_REG_boot3_INITIALISE_doublebuffer_Client_OutputRecieve().%n");//TESTBENCH
     }
     static private void stat_REG_boot3_INITIALISE_Flag_Array_Of_IsWaitingOnPraiseDoWork()
     {
         System.out.printf("entered stat_REG_boot3_INITIALISE_Flag_Array_Of_IsWaitingOnPraiseDoWork().%n");//TESTBENCH
-        for (byte praiseId = 0; praiseId < _stat_REG_Flag_Array_Of_IsWaitingOnPraiseDoWork.length; praiseId++)
+        for (byte praiseId = 0; praiseId < stat_REG_Flag_Array_Of_IsWaitingOnPraiseDoWork.length; praiseId++)
         {
-            _stat_REG_Flag_Array_Of_IsWaitingOnPraiseDoWork[praiseId] = false;
+            stat_REG_Flag_Array_Of_IsWaitingOnPraiseDoWork[praiseId] = false;
         }
         System.out.printf("exiting stat_REG_boot3_INITIALISE_Flag_Array_Of_IsWaitingOnPraiseDoWork().%n");//TESTBENCH
     }
     static private void stat_REG_boot3_INITIALISE_Stack_Client_InputSend()
     {
         System.out.printf("entered stat_REG_boot3_INITIALISE_Stack_Client_InputSend().%n");//TESTBENCH
-        _stat_REG_FlagIsLoaded_Stack_Client_OutputRecieve = false;
+        stat_REG_FlagIsLoaded_Stack_Client_OutputRecieve = false;
         System.out.printf("exiting stat_REG_boot3_INITIALISE_Stack_Client_InputSend().%n");//TESTBENCH
     }
     static private void stat_REG_boot3_INITIALISE_Stack_Client_OutputRecieve()
     {
         System.out.printf("entered stat_REG_boot3_INITIALISE_Stack_Client_OutputRecieve().%n");//TESTBENCH
-        _stat_REG_FlagIsLoaded_Stack_Client_OutputRecieve = false;
+        stat_REG_FlagIsLoaded_Stack_Client_OutputRecieve = false;
         System.out.printf("exiting stat_REG_boot3_INITIALISE_Stack_Client_OutputRecieve().%n");//TESTBENCH
     }
     static private boolean stat_REG_get_FlagIsLoaded_Stack_Client_InputSend()
     {
-        return _stat_REG_FlagIsLoaded_Stack_Client_InputSend;
+        return stat_REG_FlagIsLoaded_Stack_Client_InputSend;
     }
     static private boolean stat_REG_get_FlagIsLoaded_Stack_Client_OutputRecieve()
     {
-        return _stat_REG_FlagIsLoaded_Stack_Client_OutputRecieve;
+        return stat_REG_FlagIsLoaded_Stack_Client_OutputRecieve;
     }
     static private boolean stat_REG_get_StateWRITE_doublebuffer_Client_InputSend()
     {
-        return _stat_REG_StateWRITE_doublebuffer_Client_InputSend;
+        return stat_REG_StateWRITE_doublebuffer_Client_InputSend;
     }
     static private boolean stat_REG_get_StateWRITE_doublebuffer_Client_OutputRecieve()
     {
-        return _stat_REG_StateWRITE_doublebuffer_Client_OutputRecieve;
+        return stat_REG_StateWRITE_doublebuffer_Client_OutputRecieve;
     }
     static private boolean[] stat_REG_get_Flag_Array_Of_IsWaitingOnPraiseDoWork()
     {
-        return _stat_REG_Flag_Array_Of_IsWaitingOnPraiseDoWork;
+        return stat_REG_Flag_Array_Of_IsWaitingOnPraiseDoWork;
     }
     
     static private void stat_REG_set_FlagIsLoaded_Stack_Client_InputSend(boolean value)
     {
-        _stat_REG_FlagIsLoaded_Stack_Client_InputSend = value;
+        stat_REG_FlagIsLoaded_Stack_Client_InputSend = value;
     }
     static private void stat_REG_set_FlagIsLoaded_Stack_Client_OutputSend(boolean value)
     {
-        _stat_REG_FlagIsLoaded_Stack_Client_OutputRecieve = value;
+        stat_REG_FlagIsLoaded_Stack_Client_OutputRecieve = value;
     }
     static private void stat_REG_set_StateWRITE_doublebuffer_Client_InputSend(boolean state_Buffer_Input_ToWrite)
     {
-        _stat_REG_StateWRITE_doublebuffer_Client_InputSend = state_Buffer_Input_ToWrite;
+        stat_REG_StateWRITE_doublebuffer_Client_InputSend = state_Buffer_Input_ToWrite;
     }
     static private void stat_REG_set_StateWRITE_doublebuffer_Client_OutputRecieve(boolean state_Buffer_Output_ToWrite)
     {
-        _stat_REG_StateWRITE_doublebuffer_Client_OutputRecieve = state_Buffer_Output_ToWrite;
+        stat_REG_StateWRITE_doublebuffer_Client_OutputRecieve = state_Buffer_Output_ToWrite;
     }
 }

@@ -2,8 +2,8 @@ package engine;
 
 public class Execute_Control
 {
-    private static boolean _stat_REG_ptr_Flag_isSystemInitialised;
-    private static boolean[] _stat_REG_ptr_Flag_array_ThreadInitialised;
+    private static boolean stat_REG_ptr_Flag_isSystemInitialised;
+    private static boolean[] stat_REG_ptr_Flag_array_ThreadInitialised;
     // public.
     public Execute_Control()
     {
@@ -70,39 +70,39 @@ public class Execute_Control
     }
     private static void stat_REG_boot2_SUBSTANTIATE_Flag_isSystemInitialised()
     {
-        _stat_REG_ptr_Flag_isSystemInitialised = true;
+        stat_REG_ptr_Flag_isSystemInitialised = true;
     }
     private static void stat_REG_boot2_SUBSTANTIATE_Flag_array_ThreadInitialised()
     {
-        _stat_REG_ptr_Flag_array_ThreadInitialised = new boolean[3];
+        stat_REG_ptr_Flag_array_ThreadInitialised = new boolean[3];
         for(byte threadId = 0; threadId < Global.dyn_REG_get_numberOfCores(); threadId++) {
-            _stat_REG_ptr_Flag_array_ThreadInitialised[threadId] = true;
+            stat_REG_ptr_Flag_array_ThreadInitialised[threadId] = true;
         }
     }
     private static void stat_REG_boot3_INITIALISE_Flag_isSystemInitialised()
     {
-        _stat_REG_ptr_Flag_isSystemInitialised = false;
+        stat_REG_ptr_Flag_isSystemInitialised = false;
     }
     private static void stat_REG_boot3_INITIALISE_Flag_array_ThreadInitialised()
     {
         for(byte threadId = 0; threadId < Global.dyn_REG_get_numberOfCores(); threadId++) {
-            _stat_REG_ptr_Flag_array_ThreadInitialised[threadId] = false;
+            stat_REG_ptr_Flag_array_ThreadInitialised[threadId] = false;
         }
     }
     private static boolean stat_REG_get_ptr_Flag_is_SystemInitialised()
     {
-        return _stat_REG_ptr_Flag_isSystemInitialised;
+        return stat_REG_ptr_Flag_isSystemInitialised;
     }
     private static boolean stat_get_ptr_list_Of_flag_ThreadInitialised(byte threadId)
     {
-        return _stat_REG_ptr_Flag_array_ThreadInitialised[threadId];
+        return stat_REG_ptr_Flag_array_ThreadInitialised[threadId];
     }
     private static void stat_REG_set_Flag_is_SystemInitialised(boolean newFlag)
     {
-        _stat_REG_ptr_Flag_isSystemInitialised = newFlag;
+        stat_REG_ptr_Flag_isSystemInitialised = newFlag;
     }
     private static void stat_REG_set_Item_On_List_Of_Flag_ThreadInitialised(byte threadId, boolean newFlag)
     {
-        _stat_REG_ptr_Flag_array_ThreadInitialised[threadId] = newFlag;
+        stat_REG_ptr_Flag_array_ThreadInitialised[threadId] = newFlag;
     }
 }

@@ -1,5 +1,6 @@
-package independent;
+package independent.concurrent_interput_request_packet;
 import engine.Framework;
+import independent.praise_sets.User_Input;
 import independent.praise_sets.Input_praise0;
 import independent.praise_sets.Input_praise1;
 import independent.praise_sets.Input_praise2;

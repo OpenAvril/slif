@@ -4,8 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b962a268-f1f7-4c13-b799-c40e7ab002d8" name="Changes" comment="PUBLISHED_2026_12_04_1209, &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, Implementation, Testing, Review.:-&gt; **Published**.&#10;&#10;---&#10;PUBLISHED: PUBLISHED_2026_12_04_1209.&#10; - slif_mutex_que-1.5.4.jar&#10; - slif_launch_que-1.5.4.jar&#10;&#10;BUILD:&#10; - slif_stemisphore-1.5.1.jar&#10; - slif_epicentre-1.5.1-SNAPSHOT.jar&#10; - server_assembly-1.5.1-SNAPSHOT.jar&#10; &#10; TODO:&#10; - slif_client_assembly-1.0.0-SNAPSHOT.jar&#10; &#10;---&#10;---">
-      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/com/github/openavril/slif/ClientAssembly.java" afterDir="false" />
+    <list default="true" id="b962a268-f1f7-4c13-b799-c40e7ab002d8" name="Changes" comment="PUBLISHED_2026_12_04_1219, &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, Implementation, Testing, Review.:-&gt; **Published**.&#10;&#10;---&#10;PUBLISHED: PUBLISHED_2026_12_04_1219.&#10; - slif_mutex_que-1.5.4.jar&#10; - slif_launch_que-1.5.4.jar&#10;&#10;BUILD:&#10; - slif_stemisphore-1.5.1.jar&#10; - slif_epicentre-1.5.1-SNAPSHOT.jar&#10; - server_assembly-1.5.1-SNAPSHOT.jar&#10; &#10; TODO:&#10; - slif_client_assembly-1.0.0-SNAPSHOT.jar&#10; &#10;---&#10;---">
       <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/libs/slif_launch_que-1.5.4.jar" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/libs/slif_mutex_que-1.5.4.jar" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/concurrent_bussing_on_chip/src/main/java/libs/libzinc_stemisphore.a" afterDir="false" />
@@ -15,6 +14,32 @@
       <change afterPath="$PROJECT_DIR$/server_assembly/src/main/java/libs/slif_epicentre-1.5.1-SNAPSHOT.jar" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/server_assembly/src/main/java/libs/slif_launch_que-1.5.4.jar" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/server_assembly/src/main/java/libs/slif_mutex_que-1.5.4.jar" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/client_assembly/src/main/java/SIMULATION/Simulation.java" beforeDir="false" afterPath="$PROJECT_DIR$/client_assembly/src/main/java/SIMULATION/Simulation.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/client_assembly/src/main/java/com/github/openavril/slif/ClientAssembly.java" beforeDir="false" afterPath="$PROJECT_DIR$/client_assembly/src/main/java/com/github/openavril/slif/ClientAssembly.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/client_assembly/src/main/java/com/github/openavril/slif/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/client_assembly/src/main/java/com/github/openavril/slif/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/client_assembly/src/main/java/engine/App.java" beforeDir="false" afterPath="$PROJECT_DIR$/client_assembly/src/main/java/engine/App.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/client_assembly/src/main/java/engine/Data_Control.java" beforeDir="false" afterPath="$PROJECT_DIR$/client_assembly/src/main/java/engine/Data_Control.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/client_assembly/src/main/java/engine/Execute.java" beforeDir="false" afterPath="$PROJECT_DIR$/client_assembly/src/main/java/engine/Execute.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/client_assembly/src/main/java/engine/Execute_Control.java" beforeDir="false" afterPath="$PROJECT_DIR$/client_assembly/src/main/java/engine/Execute_Control.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/client_assembly/src/main/java/engine/Framework.java" beforeDir="false" afterPath="$PROJECT_DIR$/client_assembly/src/main/java/engine/Framework.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/client_assembly/src/main/java/engine/Global.java" beforeDir="false" afterPath="$PROJECT_DIR$/client_assembly/src/main/java/engine/Global.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/client_assembly/src/main/java/independent/Algorithm.java" beforeDir="false" afterPath="$PROJECT_DIR$/client_assembly/src/main/java/independent/concurrent_interput_request_packet/Algorithm.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/client_assembly/src/main/java/independent/Input.java" beforeDir="false" afterPath="$PROJECT_DIR$/client_assembly/src/main/java/independent/concurrent_interput_request_packet/Input.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/client_assembly/src/main/java/independent/Output.java" beforeDir="false" afterPath="$PROJECT_DIR$/client_assembly/src/main/java/independent/concurrent_interput_request_packet/Output.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/client_assembly/src/main/java/independent/User_Algorithm.java" beforeDir="false" afterPath="$PROJECT_DIR$/client_assembly/src/main/java/independent/praise_sets/User_Algorithm.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/client_assembly/src/main/java/independent/User_Input.java" beforeDir="false" afterPath="$PROJECT_DIR$/client_assembly/src/main/java/independent/praise_sets/User_Input.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/client_assembly/src/main/java/independent/User_Output.java" beforeDir="false" afterPath="$PROJECT_DIR$/client_assembly/src/main/java/independent/praise_sets/User_Output.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/client_assembly/src/main/java/threads/IO_ListenRespond.java" beforeDir="false" afterPath="$PROJECT_DIR$/client_assembly/src/main/java/threads/IO_ListenRespond.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/server_assembly/src/main/java/SIMULATION/Simulation.java" beforeDir="false" afterPath="$PROJECT_DIR$/server_assembly/src/main/java/SIMULATION/Simulation.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/server_assembly/src/main/java/engine/Framework.java" beforeDir="false" afterPath="$PROJECT_DIR$/server_assembly/src/main/java/engine/Framework.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/server_assembly/src/main/java/independent/Algorithm.java" beforeDir="false" afterPath="$PROJECT_DIR$/server_assembly/src/main/java/independent/concurrent_interput_request_packet/Algorithm.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/server_assembly/src/main/java/independent/Input.java" beforeDir="false" afterPath="$PROJECT_DIR$/server_assembly/src/main/java/independent/concurrent_interput_request_packet/Input.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/server_assembly/src/main/java/independent/Output.java" beforeDir="false" afterPath="$PROJECT_DIR$/server_assembly/src/main/java/independent/concurrent_interput_request_packet/Output.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/server_assembly/src/main/java/independent/User_Algorithm.java" beforeDir="false" afterPath="$PROJECT_DIR$/server_assembly/src/main/java/independent/praise_sets/User_Algorithm.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/server_assembly/src/main/java/independent/User_Input.java" beforeDir="false" afterPath="$PROJECT_DIR$/server_assembly/src/main/java/independent/praise_sets/User_Input.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/server_assembly/src/main/java/independent/User_Output.java" beforeDir="false" afterPath="$PROJECT_DIR$/server_assembly/src/main/java/independent/praise_sets/User_Output.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/server_assembly/src/main/java/independent/threads/Thread_InputListen.java" beforeDir="false" afterPath="$PROJECT_DIR$/server_assembly/src/main/java/independent/threads/Thread_InputListen.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/server_assembly/src/main/java/independent/threads/Thread_OutputRespond.java" beforeDir="false" afterPath="$PROJECT_DIR$/server_assembly/src/main/java/independent/threads/Thread_OutputRespond.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -102,11 +127,11 @@
       <recent name="$PROJECT_DIR$/server_assembly/src/main/java/com/github/openavril/slif/server_assembly/libs" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/client_assembly/src/main/java/independent/praise_sets" />
+      <recent name="$PROJECT_DIR$/client_assembly/src/main/java/independent/concurrent_interput_request_packet" />
       <recent name="$PROJECT_DIR$/slif_client_assembly/src/main/java/com/github/openavril/slif" />
       <recent name="$PROJECT_DIR$/launch_que/src/main/java/com/github/openavril/slif" />
       <recent name="$PROJECT_DIR$/launch_que/src/main/java/com/github/openavril" />
-      <recent name="$PROJECT_DIR$/epicentre/src/main/java/com/github/openavril/slif" />
-      <recent name="$PROJECT_DIR$/launch_que/src/main/java/libs" />
     </key>
   </component>
   <component name="RunManager">
@@ -392,14 +417,21 @@
       <option name="project" value="LOCAL" />
       <updated>1796350217331</updated>
     </task>
-    <option name="localTasksCounter" value="31" />
+    <task id="LOCAL-00031" summary="PUBLISHED_2026_12_04_1219, &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, Implementation, Testing, Review.:-&gt; **Published**.&#10;&#10;---&#10;PUBLISHED: PUBLISHED_2026_12_04_1219.&#10; - slif_mutex_que-1.5.4.jar&#10; - slif_launch_que-1.5.4.jar&#10;&#10;BUILD:&#10; - slif_stemisphore-1.5.1.jar&#10; - slif_epicentre-1.5.1-SNAPSHOT.jar&#10; - server_assembly-1.5.1-SNAPSHOT.jar&#10; &#10; TODO:&#10; - slif_client_assembly-1.0.0-SNAPSHOT.jar&#10; &#10;---&#10;---">
+      <option name="closed" value="true" />
+      <created>1796350802112</created>
+      <option name="number" value="00031" />
+      <option name="presentableId" value="LOCAL-00031" />
+      <option name="project" value="LOCAL" />
+      <updated>1796350802112</updated>
+    </task>
+    <option name="localTasksCounter" value="32" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="DEVELOPMENT_2026_11_23_1157 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;PHASE: Design, Implementation, **Testing**, *Review*.&#10;&#10;---&#10;BUILT: DEVELOPMENT_2026_11_23_1157.&#10; - slif_mutex_que-1.3.0.jar&#10; - slif_launch_que-1.3.0.jar&#10; - slif_epicentre-1.3.0-SNAPSHOT.jar (Testbench)&#10;&#10;---&#10;TODO: &#10; - LIBRARIES:&#10;   - server_assembly-x.x.x.jar&#10;&#10;---&#10;---" />
     <MESSAGE value="DEVELOPMENT_2026_11_23_1634 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;PHASE: Design, Implementation, **Testing**, *Review*.&#10;&#10;---&#10;BUILT: DEVELOPMENT_2026_11_23_1634.&#10; - slif_mutex_que-1.3.0.jar&#10; - slif_launch_que-1.3.0.jar&#10; - slif_epicentre-1.3.0-SNAPSHOT.jar (Testbench)&#10;&#10;---&#10;TODO: &#10; - LIBRARIES:&#10;   - server_assembly-x.x.x.jar&#10;&#10;---&#10;---" />
     <MESSAGE value="DEVELOPMENT_2026_11_23_1654 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;PHASE: Design, Implementation, **Testing**, *Review*.&#10;&#10;---&#10;BUILT: DEVELOPMENT_2026_11_23_1654.&#10; - slif_mutex_que-1.3.0.jar&#10; - slif_launch_que-1.3.0.jar&#10; - slif_epicentre-1.3.0-SNAPSHOT.jar (Testbench)&#10;&#10;---&#10;TODO:&#10; - PUBLISH&#10;   - slif_epicentre-1.4.1-SNAPSHOT.jar &#10; - LIBRARIES:&#10;   - server_assembly-x.x.x.jar&#10;&#10;---&#10;---" />
     <MESSAGE value="DEVELOPMENT_2026_11_23_1702 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;PHASE: Design, Implementation, **Testing**, *Review*.&#10;&#10;---&#10;BUILT: DEVELOPMENT_2026_11_23_1702.&#10; - slif_mutex_que-1.3.0.jar&#10; - slif_launch_que-1.3.0.jar&#10; - slif_epicentre-1.3.0-SNAPSHOT.jar (Testbench)&#10;&#10;---&#10;TODO:&#10; - PUBLISH&#10;   - slif_epicentre-1.4.1-SNAPSHOT.jar &#10; - LIBRARIES:&#10;   - server_assembly-x.x.x.jar&#10;&#10;---&#10;---" />
@@ -424,7 +456,8 @@
     <MESSAGE value="PUBLISHED_2026_12_01_1630, &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, Implementation, Testing, Review.:-&gt; **Published**.&#10;&#10;---&#10;PUBLISHED: PUBLISHED_2026_12_01_1630.&#10; - slif_mutex_que-1.5.4.jar&#10; - slif_launch_que-1.5.4.jar&#10;&#10;BUILD:&#10; - slif_stemisphore-1.5.1.jar&#10; - slif_epicentre-1.5.1-SNAPSHOT.jar&#10; - server_assembly-1.5.1-SNAPSHOT.jar&#10; &#10;---&#10;---" />
     <MESSAGE value="PUBLISHED_2026_12_04_1157, &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, Implementation, Testing, Review.:-&gt; **Published**.&#10;&#10;---&#10;PUBLISHED: PUBLISHED_2026_12_04_1157.&#10; - slif_mutex_que-1.5.4.jar&#10; - slif_launch_que-1.5.4.jar&#10;&#10;BUILD:&#10; - slif_stemisphore-1.5.1.jar&#10; - slif_epicentre-1.5.1-SNAPSHOT.jar&#10; - server_assembly-1.5.1-SNAPSHOT.jar&#10; - slif_client_assembly-1.0.0-SNAPSHOT.jar&#10; &#10;---&#10;---" />
     <MESSAGE value="PUBLISHED_2026_12_04_1209, &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, Implementation, Testing, Review.:-&gt; **Published**.&#10;&#10;---&#10;PUBLISHED: PUBLISHED_2026_12_04_1209.&#10; - slif_mutex_que-1.5.4.jar&#10; - slif_launch_que-1.5.4.jar&#10;&#10;BUILD:&#10; - slif_stemisphore-1.5.1.jar&#10; - slif_epicentre-1.5.1-SNAPSHOT.jar&#10; - server_assembly-1.5.1-SNAPSHOT.jar&#10; &#10; TODO:&#10; - slif_client_assembly-1.0.0-SNAPSHOT.jar&#10; &#10;---&#10;---" />
-    <option name="LAST_COMMIT_MESSAGE" value="PUBLISHED_2026_12_04_1209, &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, Implementation, Testing, Review.:-&gt; **Published**.&#10;&#10;---&#10;PUBLISHED: PUBLISHED_2026_12_04_1209.&#10; - slif_mutex_que-1.5.4.jar&#10; - slif_launch_que-1.5.4.jar&#10;&#10;BUILD:&#10; - slif_stemisphore-1.5.1.jar&#10; - slif_epicentre-1.5.1-SNAPSHOT.jar&#10; - server_assembly-1.5.1-SNAPSHOT.jar&#10; &#10; TODO:&#10; - slif_client_assembly-1.0.0-SNAPSHOT.jar&#10; &#10;---&#10;---" />
+    <MESSAGE value="PUBLISHED_2026_12_04_1219, &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, Implementation, Testing, Review.:-&gt; **Published**.&#10;&#10;---&#10;PUBLISHED: PUBLISHED_2026_12_04_1219.&#10; - slif_mutex_que-1.5.4.jar&#10; - slif_launch_que-1.5.4.jar&#10;&#10;BUILD:&#10; - slif_stemisphore-1.5.1.jar&#10; - slif_epicentre-1.5.1-SNAPSHOT.jar&#10; - server_assembly-1.5.1-SNAPSHOT.jar&#10; &#10; TODO:&#10; - slif_client_assembly-1.0.0-SNAPSHOT.jar&#10; &#10;---&#10;---" />
+    <option name="LAST_COMMIT_MESSAGE" value="PUBLISHED_2026_12_04_1219, &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, Implementation, Testing, Review.:-&gt; **Published**.&#10;&#10;---&#10;PUBLISHED: PUBLISHED_2026_12_04_1219.&#10; - slif_mutex_que-1.5.4.jar&#10; - slif_launch_que-1.5.4.jar&#10;&#10;BUILD:&#10; - slif_stemisphore-1.5.1.jar&#10; - slif_epicentre-1.5.1-SNAPSHOT.jar&#10; - server_assembly-1.5.1-SNAPSHOT.jar&#10; &#10; TODO:&#10; - slif_client_assembly-1.0.0-SNAPSHOT.jar&#10; &#10;---&#10;---" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

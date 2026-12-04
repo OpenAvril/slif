@@ -1,12 +1,12 @@
 package engine;
 
 import SIMULATION.Simulation;
-import independent.Algorithm;
-import independent.Input;
-import independent.Output;
-import independent.User_Algorithm;
-import independent.User_Input;
-import independent.User_Output;
+import independent.concurrent_interput_request_packet.Algorithm;
+import independent.concurrent_interput_request_packet.Input;
+import independent.concurrent_interput_request_packet.Output;
+import independent.praise_sets.User_Algorithm;
+import independent.praise_sets.User_Input;
+import independent.praise_sets.User_Output;
 import independent.threads.Thread_InputListen;
 import independent.threads.Thread_OutputRespond;
 public class Framework {

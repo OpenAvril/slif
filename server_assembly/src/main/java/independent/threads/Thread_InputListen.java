@@ -3,7 +3,7 @@ import com.github.openavril.slif.Epicentre;
 import com.github.openavril.slif.MutexQue;
 import engine.Framework;
 import engine.Global;
-import independent.Input;
+import independent.concurrent_interput_request_packet.Input;
 import independent.praise_sets.*;
 
 public class Thread_InputListen {

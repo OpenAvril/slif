@@ -1,8 +1,4 @@
-package independent;
-import independent.praise_sets.Output_praise0;
-import independent.praise_sets.Output_praise1;
-import independent.praise_sets.Output_praise2;
-import independent.praise_sets.Output_praise3;
+package independent.praise_sets;
 import java.util.LinkedList;
 public class User_Output {
     private static Output_praise0 stat_CLASS_Subest_praise0;

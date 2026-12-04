@@ -1,8 +1,4 @@
-package independent;
-import independent.praise_sets.Algorithm_praise0;
-import independent.praise_sets.Algorithm_praise1;
-import independent.praise_sets.Algorithm_praise2;
-import independent.praise_sets.Algorithm_praise3;
+package independent.praise_sets;
 import java.util.LinkedList;
 public class User_Algorithm {
     private static Algorithm_praise0 stat_CLASS_Subest_praise0;

@@ -3,16 +3,16 @@ import engine.Framework;
 import main.IO.ClientAssembly;
 public class Main
 {
-    private static Framework _stat_PGM_ClientAssembly = null;
+    private static Framework stat_PGM_ClientAssembly = null;
     // public.
     public static void main(String[] args) {
         System.out.printf("entered first member function, main().%n");
-        _stat_PGM_ClientAssembly = ClientAssembly.app_generate_Program();
+        stat_PGM_ClientAssembly = ClientAssembly.app_generate_Program();
         System.out.printf("%n");
         System.out.printf("        ,     \\      /      ,%n");
-        System.out.printf("       / \\    )\\ __ /(     / \\ %n");
+        System.out.printf("       / \\    )\\ _ /(     / \\ %n");
         System.out.printf("      /   \\   (_\\  /_)    /   \\ %n");
-        System.out.printf("____ / ____\\__ \\@  @/ ___/_____\\_____%n");
+        System.out.printf("____ / ___\\__ \\@  @/ __/_____\\_____%n");
         System.out.printf("|              |\\../|               |%n");
         System.out.printf("|               \\VV/                |%n");
         System.out.printf("|        OpenCFSD Java Assembly     |%n");

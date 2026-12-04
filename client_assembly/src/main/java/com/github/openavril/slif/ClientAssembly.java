@@ -2,7 +2,7 @@ package main.IO;
 import engine.Framework;
 public class ClientAssembly 
 {
-    public static Framework _stat_CLASS_framework;
+    public static Framework stat_CLASS_framework;
     // public.
     public static Framework app_generate_Program()
     {
@@ -21,13 +21,13 @@ public class ClientAssembly
     private static void stat_CLASS_boot1_DEFINE_framework()
     {
         System.out.printf("entered stat_CLASS_boot1_DEFINE_framework().%n");
-        _stat_CLASS_framework = null;
+        stat_CLASS_framework = null;
         System.out.printf("exiting stat_CLASS_boot1_DEFINE_framework().%n");
     }
     private static void stat_CLASS_boot3_INITIALISE_framework()
     {
         System.out.printf("entered stat_CLASS_boot3_INITIALISE_framework().%n");
-        _stat_CLASS_framework = new Framework();
+        stat_CLASS_framework = new Framework();
         try {
             stat_CLASS_get_Framework();
         }
@@ -38,6 +38,6 @@ public class ClientAssembly
     }
     private static Framework stat_CLASS_get_Framework()
     {
-        return _stat_CLASS_framework;
+        return stat_CLASS_framework;
     }
 }
