@@ -86,29 +86,27 @@ Via concurrency, 'slif' and 'slif' libraries double the combined input and outpu
 ---
 ### Stemisphore : slif_stemisphore, v-1.5.1. **UNDER DEVELOPMENT**
 
-System Bussing for slif Neural Hemisphoric Chip:
+Concurrent Bussing On A Chip / CLIB Concurrent System Bussing / Open Concurrent SCADA.
 
-CLIB Concurrent System Bussing.
+MainStreamBussing: CLIB Compound of ExclusiveCohesionMutexQueue(s) - Triple MutexQue into a set/get data buffer of bus for route of paired junctions.
 
-Open Concurrent SCADA.
+An array of a single Bus with route array of Stations. 
 
-Triple MutexQue into a set/get data buffer of bus for route of paired junctions.
+A single Bus deploying an MutexQue('AccessId_A=StationId','DataClusterId_A=BusId'), 
 
-MainStreamBussing: CLIB Compound of ExclusiveCohesionMutexQueue(s). An array of a single Bus with route array of Stations. 
+and each Station deploying an MutexQue('AccessId_B','DataClusterId_B=StationId').
 
-A single Bus deploying an ExclusiveCohesionMutexQueue('Handle_Id=BusId', 'AccessId_A=StationId4Mutex'), 
-
-and each Station deploying an ExclusiveCohesionMutexQueue('Handle_Id=StationId', 'AccessId_B=Thread4Mutex').
 
 ---
 ### LaunchQue : slif_launch_que, v-1.5.1.
 
-Left Hemisphore Task Launcher: 
+CIRST Launcher - Concurrent Interrupt Request Packet Launcher.
+
+Left Hemisphore Task Launcher:
 
 CLIB Request, Wait, Launch for 'ThreadId' at Server-Client.
 
-Concurrency; Core, Post-Process.
-
+Concurrency; Core (Super Computign), Post-Process (Post Porcess Graphics).
 
 ---
 ### LeftHemisphore : slif_epicentre, v-1.5.1. ***TEMPLATE for user Compilation*** **UNDER DEVELOPMENT**
