@@ -4,46 +4,27 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b962a268-f1f7-4c13-b799-c40e7ab002d8" name="Changes" comment="PUBLISHED_2026_12_01_1630, &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, Implementation, Testing, Review.:-&gt; **Published**.&#10;&#10;---&#10;PUBLISHED: PUBLISHED_2026_12_01_1630.&#10; - slif_mutex_que-1.5.4.jar&#10; - slif_launch_que-1.5.4.jar&#10;&#10;BUILD:&#10; - slif_stemisphore-1.5.1.jar&#10; - slif_epicentre-1.5.1-SNAPSHOT.jar&#10; - server_assembly-1.5.1-SNAPSHOT.jar&#10; &#10;---&#10;---">
-      <change afterPath="$PROJECT_DIR$/client_assembly/.idea/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client_assembly/.idea/encodings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client_assembly/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client_assembly/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/SIMULATION/Simulation.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/com/github/openavril/slif/Main.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/engine/Algorithms.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/engine/App.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/engine/Data.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/engine/Data_Control.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/engine/Execute.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/engine/Execute_Control.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/engine/Framework.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/engine/Global.java" afterDir="false" />
+    <list default="true" id="b962a268-f1f7-4c13-b799-c40e7ab002d8" name="Changes" comment="PUBLISHED_2026_12_04_1157, &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, Implementation, Testing, Review.:-&gt; **Published**.&#10;&#10;---&#10;PUBLISHED: PUBLISHED_2026_12_04_1157.&#10; - slif_mutex_que-1.5.4.jar&#10; - slif_launch_que-1.5.4.jar&#10;&#10;BUILD:&#10; - slif_stemisphore-1.5.1.jar&#10; - slif_epicentre-1.5.1-SNAPSHOT.jar&#10; - server_assembly-1.5.1-SNAPSHOT.jar&#10; - slif_client_assembly-1.0.0-SNAPSHOT.jar&#10; &#10;---&#10;---">
+      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/independent/Algorithm.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/independent/Input.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/independent/Output.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/independent/User_Algorithm.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/independent/User_Input.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/independent/User_Output.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/independent/praise_sets/Algorithm_praise0.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/independent/praise_sets/Algorithm_praise1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/independent/praise_sets/Algorithm_praise2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/independent/praise_sets/Algorithm_praise3.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/independent/praise_sets/Input_praise0.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/independent/praise_sets/Input_praise1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/independent/praise_sets/Input_praise2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/independent/praise_sets/Input_praise3.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/independent/praise_sets/Output_praise0.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/independent/praise_sets/Output_praise1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/independent/praise_sets/Output_praise2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/independent/praise_sets/Output_praise3.java" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/libs/slif_launch_que-1.5.4.jar" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/libs/slif_mutex_que-1.5.4.jar" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/structs/Algorithm.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/structs/Algorithm_Control.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/structs/Game_Instance.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/structs/Input.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/structs/Output.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/structs/User_Algorithm.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/structs/User_Input.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/structs/User_Output.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/structs/praise_sets/Algorithm_praise0.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/structs/praise_sets/Algorithm_praise1.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/structs/praise_sets/Algorithm_praise2.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/structs/praise_sets/Algorithm_praise3.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/structs/praise_sets/Input_praise0.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/structs/praise_sets/Input_praise1.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/structs/praise_sets/Input_praise2.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/structs/praise_sets/Input_praise3.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/structs/praise_sets/Output_praise0.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/structs/praise_sets/Output_praise1.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/structs/praise_sets/Output_praise2.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/structs/praise_sets/Output_praise3.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/threads/IO_ListenRespond.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/client_assembly/src/main/java/threads/PostProcess.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/concurrent_bussing_on_chip/src/main/java/libs/IO_CBOC.java" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/concurrent_bussing_on_chip/src/main/java/libs/libzinc_stemisphore.a" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/epicentre/src/main/java/libs/libzinc_epicentre.a" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/launch_que/src/main/java/libs/libzinc_launch_que.a" afterDir="false" />
@@ -51,47 +32,26 @@
       <change afterPath="$PROJECT_DIR$/server_assembly/src/main/java/libs/slif_epicentre-1.5.1-SNAPSHOT.jar" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/server_assembly/src/main/java/libs/slif_launch_que-1.5.4.jar" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/server_assembly/src/main/java/libs/slif_mutex_que-1.5.4.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/concurrent_bussing_on_chip/src/main/java/com/github/openavril/slif/CBOC/CBOC.java" beforeDir="false" afterPath="$PROJECT_DIR$/concurrent_bussing_on_chip/src/main/java/com/github/openavril/slif/CBOC/CBOC.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/epicentre/target/classes/com/github/openavril/slif/Epicentre.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/epicentre/target/classes/engine/Global.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/epicentre/target/classes/libs/IO_Epicentre.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/epicentre/target/classes/libs/Java_zinc_epicentre.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mutex_que/target/classes/com/github/openavril/slif/MutexQue.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mutex_que/target/classes/engine/Global.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mutex_que/target/classes/libs/IO_MutexQue.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mutex_que/target/classes/libs/Java_zinc_control_mutex_que.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/server_assembly/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/server_assembly/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/server_assembly/src/main/java/com/github/openavril/slif/server_assembly/Main/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/server_assembly/src/main/java/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/server_assembly/src/main/java/com/github/openavril/slif/server_assembly/SIMULATION/Simulation.java" beforeDir="false" afterPath="$PROJECT_DIR$/server_assembly/src/main/java/SIMULATION/Simulation.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/server_assembly/src/main/java/com/github/openavril/slif/server_assembly/engine/App.java" beforeDir="false" afterPath="$PROJECT_DIR$/server_assembly/src/main/java/engine/App.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/server_assembly/src/main/java/com/github/openavril/slif/server_assembly/engine/Data.java" beforeDir="false" afterPath="$PROJECT_DIR$/server_assembly/src/main/java/engine/Data.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/server_assembly/src/main/java/com/github/openavril/slif/server_assembly/engine/Execute.java" beforeDir="false" afterPath="$PROJECT_DIR$/server_assembly/src/main/java/engine/Execute.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/server_assembly/src/main/java/com/github/openavril/slif/server_assembly/engine/Execute_Control.java" beforeDir="false" afterPath="$PROJECT_DIR$/server_assembly/src/main/java/engine/Execute_Control.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/server_assembly/src/main/java/com/github/openavril/slif/server_assembly/engine/Framework.java" beforeDir="false" afterPath="$PROJECT_DIR$/server_assembly/src/main/java/engine/Framework.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/server_assembly/src/main/java/com/github/openavril/slif/server_assembly/engine/Global.java" beforeDir="false" afterPath="$PROJECT_DIR$/server_assembly/src/main/java/engine/Global.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/server_assembly/src/main/java/com/github/openavril/slif/server_assembly/independent/Algorithm.java" beforeDir="false" afterPath="$PROJECT_DIR$/server_assembly/src/main/java/independent/Algorithm.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/server_assembly/src/main/java/com/github/openavril/slif/server_assembly/independent/Input.java" beforeDir="false" afterPath="$PROJECT_DIR$/server_assembly/src/main/java/independent/Input.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/server_assembly/src/main/java/com/github/openavril/slif/server_assembly/independent/Output.java" beforeDir="false" afterPath="$PROJECT_DIR$/server_assembly/src/main/java/independent/Output.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/server_assembly/src/main/java/com/github/openavril/slif/server_assembly/independent/User_Algorithm.java" beforeDir="false" afterPath="$PROJECT_DIR$/server_assembly/src/main/java/independent/User_Algorithm.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/server_assembly/src/main/java/com/github/openavril/slif/server_assembly/independent/User_Input.java" beforeDir="false" afterPath="$PROJECT_DIR$/server_assembly/src/main/java/independent/User_Input.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/server_assembly/src/main/java/com/github/openavril/slif/server_assembly/independent/User_Output.java" beforeDir="false" afterPath="$PROJECT_DIR$/server_assembly/src/main/java/independent/User_Output.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/server_assembly/src/main/java/com/github/openavril/slif/server_assembly/independent/praise_sets/Algorithm_praise0.java" beforeDir="false" afterPath="$PROJECT_DIR$/server_assembly/src/main/java/independent/praise_sets/Algorithm_praise0.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/server_assembly/src/main/java/com/github/openavril/slif/server_assembly/independent/praise_sets/Algorithm_praise1.java" beforeDir="false" afterPath="$PROJECT_DIR$/server_assembly/src/main/java/independent/praise_sets/Algorithm_praise1.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/server_assembly/src/main/java/com/github/openavril/slif/server_assembly/independent/praise_sets/Algorithm_praise2.java" beforeDir="false" afterPath="$PROJECT_DIR$/server_assembly/src/main/java/independent/praise_sets/Algorithm_praise2.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/server_assembly/src/main/java/com/github/openavril/slif/server_assembly/independent/praise_sets/Algorithm_praise3.java" beforeDir="false" afterPath="$PROJECT_DIR$/server_assembly/src/main/java/independent/praise_sets/Algorithm_praise3.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/server_assembly/src/main/java/com/github/openavril/slif/server_assembly/independent/praise_sets/Input_praise0.java" beforeDir="false" afterPath="$PROJECT_DIR$/server_assembly/src/main/java/independent/praise_sets/Input_praise0.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/server_assembly/src/main/java/com/github/openavril/slif/server_assembly/independent/praise_sets/Input_praise1.java" beforeDir="false" afterPath="$PROJECT_DIR$/server_assembly/src/main/java/independent/praise_sets/Input_praise1.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/server_assembly/src/main/java/com/github/openavril/slif/server_assembly/independent/praise_sets/Input_praise2.java" beforeDir="false" afterPath="$PROJECT_DIR$/server_assembly/src/main/java/independent/praise_sets/Input_praise2.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/server_assembly/src/main/java/com/github/openavril/slif/server_assembly/independent/praise_sets/Input_praise3.java" beforeDir="false" afterPath="$PROJECT_DIR$/server_assembly/src/main/java/independent/praise_sets/Input_praise3.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/server_assembly/src/main/java/com/github/openavril/slif/server_assembly/independent/praise_sets/Output_praise0.java" beforeDir="false" afterPath="$PROJECT_DIR$/server_assembly/src/main/java/independent/praise_sets/Output_praise0.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/server_assembly/src/main/java/com/github/openavril/slif/server_assembly/independent/praise_sets/Output_praise1.java" beforeDir="false" afterPath="$PROJECT_DIR$/server_assembly/src/main/java/independent/praise_sets/Output_praise1.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/server_assembly/src/main/java/com/github/openavril/slif/server_assembly/independent/praise_sets/Output_praise2.java" beforeDir="false" afterPath="$PROJECT_DIR$/server_assembly/src/main/java/independent/praise_sets/Output_praise2.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/server_assembly/src/main/java/com/github/openavril/slif/server_assembly/independent/praise_sets/Output_praise3.java" beforeDir="false" afterPath="$PROJECT_DIR$/server_assembly/src/main/java/independent/praise_sets/Output_praise3.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/server_assembly/src/main/java/com/github/openavril/slif/server_assembly/independent/threads/Thread_InputListen.java" beforeDir="false" afterPath="$PROJECT_DIR$/server_assembly/src/main/java/independent/threads/Thread_InputListen.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/server_assembly/src/main/java/com/github/openavril/slif/server_assembly/independent/threads/Thread_OutputRespond.java" beforeDir="false" afterPath="$PROJECT_DIR$/server_assembly/src/main/java/independent/threads/Thread_OutputRespond.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/client_assembly/src/main/java/structs/Algorithm.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/client_assembly/src/main/java/structs/Algorithm_Control.java" beforeDir="false" afterPath="$PROJECT_DIR$/client_assembly/src/main/java/independent/Algorithm_Control.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/client_assembly/src/main/java/structs/Game_Instance.java" beforeDir="false" afterPath="$PROJECT_DIR$/client_assembly/src/main/java/independent/Game_Instance.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/client_assembly/src/main/java/structs/Input.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/client_assembly/src/main/java/structs/Output.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/client_assembly/src/main/java/structs/User_Algorithm.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/client_assembly/src/main/java/structs/User_Input.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/client_assembly/src/main/java/structs/User_Output.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/client_assembly/src/main/java/structs/praise_sets/Algorithm_praise0.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/client_assembly/src/main/java/structs/praise_sets/Algorithm_praise1.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/client_assembly/src/main/java/structs/praise_sets/Algorithm_praise2.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/client_assembly/src/main/java/structs/praise_sets/Algorithm_praise3.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/client_assembly/src/main/java/structs/praise_sets/Input_praise0.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/client_assembly/src/main/java/structs/praise_sets/Input_praise1.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/client_assembly/src/main/java/structs/praise_sets/Input_praise2.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/client_assembly/src/main/java/structs/praise_sets/Input_praise3.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/client_assembly/src/main/java/structs/praise_sets/Output_praise0.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/client_assembly/src/main/java/structs/praise_sets/Output_praise1.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/client_assembly/src/main/java/structs/praise_sets/Output_praise2.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/client_assembly/src/main/java/structs/praise_sets/Output_praise3.java" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -119,12 +79,12 @@
     &quot;assignee&quot;: &quot;ScholarDragon&quot;
   }
 }</component>
-  <component name="GithubPullRequestsUISettings">{
-  &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/OpenAvril/slif.git&quot;,
-    &quot;accountId&quot;: &quot;b32b05ec-2581-4c84-b960-e8fb7c5c53e1&quot;
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/OpenAvril/slif.git",
+    "accountId": "5200d6b7-9f27-4f40-9957-92405c21a15b"
   }
-}</component>
+}]]></component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 6,
   &quot;fromUser&quot;: false
@@ -158,7 +118,7 @@
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "git-widget-placeholder": "DEVELOPMENT",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/home/brenton-james/IdeaProjects/slif/server_assembly",
+    "last_opened_file_path": "/home/brenton-james/IdeaProjects/slif/client_assembly/src/main/java/structs/praise_sets",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -453,14 +413,21 @@
       <option name="project" value="LOCAL" />
       <updated>1796106646081</updated>
     </task>
-    <option name="localTasksCounter" value="29" />
+    <task id="LOCAL-00029" summary="PUBLISHED_2026_12_04_1157, &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, Implementation, Testing, Review.:-&gt; **Published**.&#10;&#10;---&#10;PUBLISHED: PUBLISHED_2026_12_04_1157.&#10; - slif_mutex_que-1.5.4.jar&#10; - slif_launch_que-1.5.4.jar&#10;&#10;BUILD:&#10; - slif_stemisphore-1.5.1.jar&#10; - slif_epicentre-1.5.1-SNAPSHOT.jar&#10; - server_assembly-1.5.1-SNAPSHOT.jar&#10; - slif_client_assembly-1.0.0-SNAPSHOT.jar&#10; &#10;---&#10;---">
+      <option name="closed" value="true" />
+      <created>1796349532813</created>
+      <option name="number" value="00029" />
+      <option name="presentableId" value="LOCAL-00029" />
+      <option name="project" value="LOCAL" />
+      <updated>1796349532814</updated>
+    </task>
+    <option name="localTasksCounter" value="30" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="DEVELOPMENT_2026_11_21_1323 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;PHASE: Design, Implementation, **Testing**, *Review*.&#10;&#10;---&#10;BUILT: DEVELOPMENT_2026_11_21_1323.&#10; - slif_mutex_que-1.3.0.jar&#10; - slif_launch_que-1.3.0.jar&#10; - slif_epicentre-1.3.0-SNAPSHOT.jar (Testbench)&#10;&#10;---&#10;TODO: &#10; - LIBRARIES:&#10;   - server_assembly-x.x.x.jar&#10;&#10;---&#10;---" />
     <MESSAGE value="DEVELOPMENT_2026_11_21_1336 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;PHASE: Design, Implementation, **Testing**, *Review*.&#10;&#10;---&#10;BUILT: DEVELOPMENT_2026_11_21_1336.&#10; - slif_mutex_que-1.3.0.jar&#10; - slif_launch_que-1.3.0.jar&#10; - slif_epicentre-1.3.0-SNAPSHOT.jar (Testbench)&#10;&#10;---&#10;TODO: &#10; - LIBRARIES:&#10;   - server_assembly-x.x.x.jar&#10;&#10;---&#10;---" />
     <MESSAGE value="DEVELOPMENT_2026_11_23_1157 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;PHASE: Design, Implementation, **Testing**, *Review*.&#10;&#10;---&#10;BUILT: DEVELOPMENT_2026_11_23_1157.&#10; - slif_mutex_que-1.3.0.jar&#10; - slif_launch_que-1.3.0.jar&#10; - slif_epicentre-1.3.0-SNAPSHOT.jar (Testbench)&#10;&#10;---&#10;TODO: &#10; - LIBRARIES:&#10;   - server_assembly-x.x.x.jar&#10;&#10;---&#10;---" />
     <MESSAGE value="DEVELOPMENT_2026_11_23_1634 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;PHASE: Design, Implementation, **Testing**, *Review*.&#10;&#10;---&#10;BUILT: DEVELOPMENT_2026_11_23_1634.&#10; - slif_mutex_que-1.3.0.jar&#10; - slif_launch_que-1.3.0.jar&#10; - slif_epicentre-1.3.0-SNAPSHOT.jar (Testbench)&#10;&#10;---&#10;TODO: &#10; - LIBRARIES:&#10;   - server_assembly-x.x.x.jar&#10;&#10;---&#10;---" />
@@ -485,7 +452,8 @@
     <MESSAGE value="DEVELOPMENT_2026_11_29_1957, &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review.&#10;&#10;---&#10;BUILT: DEVELOPMENT_2026_11_29_1957.&#10; - slif_mutex_que-1.5.1.jar&#10; - slif_launch_que-1.5.1.jar&#10; - slif_stemisphore-1.5.1.jar&#10; - slif_epicentre-1.5.1-SNAPSHOT.jar&#10; - server_assembly-1.5.1-SNAPSHOT.jar&#10;&#10;---&#10;IMPLEMENTED:&#10; - boot.&#10;   - slif_mutex_que-1.5.1.jar&#10;   - slif_launch_que-1.5.1.jar&#10;   - slif_stemisphore-1.5.1.jar **UNDER DEVELOPMENT**&#10;   - slif_epicentre-1.5.1-SNAPSHOT.jar **UNDER DEVELOPMENT**&#10;   - server_assembly-1.5.1-SNAPSHOT.jar **UNDER DEVELOPMENT**&#10;&#10;---&#10;TODO:&#10; - TEST-BENCH of **UNDER DEVELOPMENT**&#10; - PUBLISHING of **UNDER DEVELOPMENT**&#10;&#10;---&#10;---" />
     <MESSAGE value="PUBLISHING_2026_12_01_1617, &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, Implementation, Testing, Review.:-&gt; **Published**.&#10;&#10;---&#10;PUBLISHED: PUBLISHING_2026_12_01_1617.&#10; - slif_mutex_que-1.5.4.jar&#10; - slif_launch_que-1.5.4.jar&#10;&#10;BUILD:&#10; - slif_stemisphore-1.5.1.jar&#10; - slif_epicentre-1.5.1-SNAPSHOT.jar&#10; - server_assembly-1.5.1-SNAPSHOT.jar&#10; &#10;---&#10;---" />
     <MESSAGE value="PUBLISHED_2026_12_01_1630, &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, Implementation, Testing, Review.:-&gt; **Published**.&#10;&#10;---&#10;PUBLISHED: PUBLISHED_2026_12_01_1630.&#10; - slif_mutex_que-1.5.4.jar&#10; - slif_launch_que-1.5.4.jar&#10;&#10;BUILD:&#10; - slif_stemisphore-1.5.1.jar&#10; - slif_epicentre-1.5.1-SNAPSHOT.jar&#10; - server_assembly-1.5.1-SNAPSHOT.jar&#10; &#10;---&#10;---" />
-    <option name="LAST_COMMIT_MESSAGE" value="PUBLISHED_2026_12_01_1630, &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, Implementation, Testing, Review.:-&gt; **Published**.&#10;&#10;---&#10;PUBLISHED: PUBLISHED_2026_12_01_1630.&#10; - slif_mutex_que-1.5.4.jar&#10; - slif_launch_que-1.5.4.jar&#10;&#10;BUILD:&#10; - slif_stemisphore-1.5.1.jar&#10; - slif_epicentre-1.5.1-SNAPSHOT.jar&#10; - server_assembly-1.5.1-SNAPSHOT.jar&#10; &#10;---&#10;---" />
+    <MESSAGE value="PUBLISHED_2026_12_04_1157, &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, Implementation, Testing, Review.:-&gt; **Published**.&#10;&#10;---&#10;PUBLISHED: PUBLISHED_2026_12_04_1157.&#10; - slif_mutex_que-1.5.4.jar&#10; - slif_launch_que-1.5.4.jar&#10;&#10;BUILD:&#10; - slif_stemisphore-1.5.1.jar&#10; - slif_epicentre-1.5.1-SNAPSHOT.jar&#10; - server_assembly-1.5.1-SNAPSHOT.jar&#10; - slif_client_assembly-1.0.0-SNAPSHOT.jar&#10; &#10;---&#10;---" />
+    <option name="LAST_COMMIT_MESSAGE" value="PUBLISHED_2026_12_04_1157, &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, Implementation, Testing, Review.:-&gt; **Published**.&#10;&#10;---&#10;PUBLISHED: PUBLISHED_2026_12_04_1157.&#10; - slif_mutex_que-1.5.4.jar&#10; - slif_launch_que-1.5.4.jar&#10;&#10;BUILD:&#10; - slif_stemisphore-1.5.1.jar&#10; - slif_epicentre-1.5.1-SNAPSHOT.jar&#10; - server_assembly-1.5.1-SNAPSHOT.jar&#10; - slif_client_assembly-1.0.0-SNAPSHOT.jar&#10; &#10;---&#10;---" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -493,7 +461,7 @@
         <line-breakpoint enabled="true" type="java-method">
           <url>file://$PROJECT_DIR$/server_assembly/src/main/java/engine/Execute.java</url>
           <line>26</line>
-          <properties class="com.github.openavril.slif.server_assembly.engine.Execute">
+          <properties class="engine.Execute">
             <option name="EMULATED" value="true" />
             <option name="WATCH_EXIT" value="false" />
           </properties>
@@ -502,7 +470,7 @@
         <line-breakpoint enabled="true" type="java-method">
           <url>file://$PROJECT_DIR$/server_assembly/src/main/java/engine/Execute.java</url>
           <line>216</line>
-          <properties class="com.github.openavril.slif.server_assembly.engine.Execute">
+          <properties class="engine.Execute">
             <option name="EMULATED" value="true" />
             <option name="WATCH_EXIT" value="false" />
           </properties>
@@ -511,7 +479,7 @@
         <line-breakpoint enabled="true" type="java-method">
           <url>file://$PROJECT_DIR$/server_assembly/src/main/java/engine/Execute.java</url>
           <line>102</line>
-          <properties class="com.github.openavril.slif.server_assembly.engine.Execute">
+          <properties class="engine.Execute">
             <option name="EMULATED" value="true" />
             <option name="WATCH_EXIT" value="false" />
           </properties>
@@ -520,7 +488,7 @@
         <line-breakpoint enabled="true" type="java-method">
           <url>file://$PROJECT_DIR$/server_assembly/src/main/java/engine/Execute.java</url>
           <line>226</line>
-          <properties class="com.github.openavril.slif.server_assembly.engine.Execute">
+          <properties class="engine.Execute">
             <option name="EMULATED" value="true" />
             <option name="WATCH_EXIT" value="false" />
           </properties>
@@ -529,7 +497,7 @@
         <line-breakpoint enabled="true" type="java-method">
           <url>file://$PROJECT_DIR$/server_assembly/src/main/java/engine/Framework.java</url>
           <line>314</line>
-          <properties class="com.github.openavril.slif.server_assembly.engine.Framework" method="stat_STRUCT_boot3_INITIALISE_Input">
+          <properties class="engine.Framework" method="stat_STRUCT_boot3_INITIALISE_Input">
             <option name="EMULATED" value="true" />
             <option name="WATCH_EXIT" value="false" />
           </properties>
@@ -538,7 +506,7 @@
         <line-breakpoint enabled="true" type="java-method">
           <url>file://$PROJECT_DIR$/server_assembly/src/main/java/engine/Framework.java</url>
           <line>251</line>
-          <properties class="com.github.openavril.slif.server_assembly.engine.Framework">
+          <properties class="engine.Framework" method="stat_CLASS_boot3_INITIALISE_Framework">
             <option name="EMULATED" value="true" />
             <option name="WATCH_EXIT" value="false" />
           </properties>
@@ -547,7 +515,7 @@
         <line-breakpoint enabled="true" type="java-method">
           <url>file://$PROJECT_DIR$/server_assembly/src/main/java/engine/Framework.java</url>
           <line>404</line>
-          <properties class="com.github.openavril.slif.server_assembly.engine.Framework">
+          <properties class="engine.Framework" method="stat_STRUCT_get_User_Algorithm">
             <option name="EMULATED" value="true" />
             <option name="WATCH_EXIT" value="false" />
           </properties>
@@ -556,7 +524,7 @@
         <line-breakpoint enabled="true" type="java-method">
           <url>file://$PROJECT_DIR$/server_assembly/src/main/java/SIMULATION/Simulation.java</url>
           <line>20</line>
-          <properties class="SIMULATION.Simulation" method="&lt;init&gt;">
+          <properties class="SIMULATION.Simulation">
             <option name="EMULATED" value="true" />
             <option name="WATCH_EXIT" value="false" />
           </properties>
@@ -565,7 +533,7 @@
         <line-breakpoint enabled="true" type="java-method">
           <url>file://$PROJECT_DIR$/server_assembly/src/main/java/engine/Framework.java</url>
           <line>412</line>
-          <properties class="com.github.openavril.slif.server_assembly.engine.Framework">
+          <properties class="engine.Framework">
             <option name="EMULATED" value="true" />
             <option name="WATCH_EXIT" value="false" />
           </properties>
@@ -574,7 +542,7 @@
         <line-breakpoint enabled="true" type="java-method">
           <url>file://$PROJECT_DIR$/server_assembly/src/main/java/independent/threads/Thread_OutputRespond.java</url>
           <line>75</line>
-          <properties class="com.github.openavril.slif.server_assembly.independent.threads.Thread_OutputRespond" method="dyn_REG_get_flag_isNewOutputReady">
+          <properties class="independent.threads.Thread_OutputRespond" method="dyn_REG_get_flag_isNewOutputReady">
             <option name="EMULATED" value="true" />
             <option name="WATCH_EXIT" value="false" />
           </properties>
@@ -583,7 +551,7 @@
         <line-breakpoint enabled="true" type="java-method">
           <url>file://$PROJECT_DIR$/server_assembly/src/main/java/engine/Framework.java</url>
           <line>220</line>
-          <properties class="com.github.openavril.slif.server_assembly.engine.Framework" method="stat_CLASS_boot0_DECLAIRE_Framework">
+          <properties class="engine.Framework" method="stat_CLASS_boot0_DECLAIRE_Framework">
             <option name="EMULATED" value="true" />
             <option name="WATCH_EXIT" value="false" />
           </properties>
@@ -592,7 +560,7 @@
         <line-breakpoint enabled="true" type="java-method">
           <url>file://$PROJECT_DIR$/server_assembly/src/main/java/engine/Framework.java</url>
           <line>341</line>
-          <properties class="com.github.openavril.slif.server_assembly.engine.Framework" method="stat_STRUCT_boot3_INITIALISE_User_Input">
+          <properties class="engine.Framework" method="stat_STRUCT_boot3_INITIALISE_User_Input">
             <option name="EMULATED" value="true" />
             <option name="WATCH_EXIT" value="false" />
           </properties>
@@ -601,7 +569,7 @@
         <line-breakpoint enabled="true" type="java-method">
           <url>file://$PROJECT_DIR$/server_assembly/src/main/java/engine/Execute.java</url>
           <line>94</line>
-          <properties class="com.github.openavril.slif.server_assembly.engine.Execute" method="stat_CLASS_boot1_DEFINE_Execute_Control">
+          <properties class="engine.Execute">
             <option name="EMULATED" value="true" />
             <option name="WATCH_EXIT" value="false" />
           </properties>
@@ -610,7 +578,7 @@
         <line-breakpoint enabled="true" type="java-method">
           <url>file://$PROJECT_DIR$/server_assembly/src/main/java/engine/Execute.java</url>
           <line>114</line>
-          <properties class="com.github.openavril.slif.server_assembly.engine.Execute">
+          <properties class="engine.Execute">
             <option name="EMULATED" value="true" />
             <option name="WATCH_EXIT" value="false" />
           </properties>
@@ -619,7 +587,7 @@
         <line-breakpoint enabled="true" type="java-method">
           <url>file://$PROJECT_DIR$/server_assembly/src/main/java/engine/Execute.java</url>
           <line>13</line>
-          <properties class="com.github.openavril.slif.server_assembly.engine.Execute">
+          <properties class="engine.Execute">
             <option name="EMULATED" value="true" />
             <option name="WATCH_EXIT" value="false" />
           </properties>
