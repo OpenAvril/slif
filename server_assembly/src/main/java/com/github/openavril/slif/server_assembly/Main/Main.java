@@ -1,7 +1,7 @@
 package com.github.openavril.slif.server_assembly.Main;
+
 import com.github.openavril.slif.MutexQue;
-import com.github.openavril.slif.server_assembly.engine.Framework;
-import com.github.openavril.slif.server_assembly.engine.Global;
+import engine.Framework;
 
 import java.io.IOException;
 public class Main
