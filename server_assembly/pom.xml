@@ -6,7 +6,7 @@
 
     <groupId>com.github.openavril.slif</groupId>
     <artifactId>slif_server_assembly</artifactId>
-    <version>1.5.4-SNAPSHOT</version>
+    <version>1.6.2-SNAPSHOT</version>
 
     <properties>
         <maven.compiler.source>8</maven.compiler.source>
@@ -41,31 +41,31 @@
         <dependency>
             <groupId>net.java.dev.jna</groupId>
             <artifactId>jna</artifactId>
-            <version>5.13.0</version> <!-- Use the latest version -->
+            <version>5.13.0</version>
         </dependency>
         <dependency>
             <groupId>net.java.dev.jna</groupId>
             <artifactId>jna-platform</artifactId>
-            <version>5.13.0</version> <!-- Use the latest version -->
+            <version>5.13.0</version>
         </dependency>
         <dependency>
             <groupId>com.github.openavril.slif</groupId>
             <artifactId>slif_mutex_que</artifactId>
-            <version>1.5.4</version>
+            <version>1.6.2-SNAPSHOT</version>
             <scope>system</scope>
             <systemPath>${project.basedir}/src/main/java/libs/slif_mutex_que-1.5.4.jar</systemPath>
         </dependency>
         <dependency>
             <groupId>com.github.openavril.slif</groupId>
             <artifactId>slif_launch_que</artifactId>
-            <version>1.5.4</version>
+            <version>1.6.2-SNAPSHOT</version>
             <scope>system</scope>
             <systemPath>${project.basedir}/src/main/java/libs/slif_launch_que-1.5.4.jar</systemPath>
         </dependency>
         <dependency>
             <groupId>com.github.openavril.slif</groupId>
             <artifactId>slif_epicentre</artifactId>
-            <version>1.5.4</version>
+            <version>1.6.2-SNAPSHOT</version>
             <scope>system</scope>
             <systemPath>${project.basedir}/src/main/java/libs/slif_epicentre-1.5.1-SNAPSHOT.jar</systemPath>
         </dependency>

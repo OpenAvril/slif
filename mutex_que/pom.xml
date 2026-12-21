@@ -4,7 +4,7 @@
 
   <groupId>com.github.openavril.slif</groupId>
   <artifactId>slif_mutex_que</artifactId>
-  <version>1.5.4</version>
+  <version>1.6.2-SNAPSHOT</version>
   <packaging>jar</packaging>
 
   <name>slif_mutex_que</name>
